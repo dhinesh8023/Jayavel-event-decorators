@@ -1,0 +1,1821 @@
+{
+  "bookings": [],
+  "blockedDates": [],
+  "reviews": [
+    {
+      "id": "REV-6EC10E",
+      "reviewerName": "Dhinesh",
+      "eventType": "Wedding Stage & Reception",
+      "rating": 4,
+      "message": "An Good and an experienced people who made our wedding",
+      "retentionDays": 45,
+      "createdAt": "2026-12-07T09:35:59.131Z",
+      "expiresAt": "2027-01-21T09:35:59.131Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "LOG-36A5A56F",
+      "action": "SITE_CONFIG_UPDATED",
+      "details": {
+        "modelsCount": 32,
+        "cateringSectionsCount": 9,
+        "entrancePhotosCount": 5,
+        "entranceVideosCount": 4,
+        "stageVideosCount": 6
+      },
+      "timestamp": "2026-12-08T09:47:21.136Z"
+    },
+    {
+      "id": "LOG-26D51FBC",
+      "action": "SITE_CONFIG_UPDATED",
+      "details": {
+        "modelsCount": 32,
+        "cateringSectionsCount": 9,
+        "entrancePhotosCount": 5,
+        "entranceVideosCount": 4,
+        "stageVideosCount": 6
+      },
+      "timestamp": "2026-12-08T09:40:39.247Z"
+    },
+    {
+      "id": "LOG-CF3E3365",
+      "action": "SITE_CONFIG_UPDATED",
+      "details": {
+        "modelsCount": 32,
+        "cateringSectionsCount": 9,
+        "entrancePhotosCount": 5,
+        "entranceVideosCount": 4,
+        "stageVideosCount": 6
+      },
+      "timestamp": "2026-12-08T09:30:48.654Z"
+    },
+    {
+      "id": "LOG-D857B52A",
+      "action": "SITE_CONFIG_UPDATED",
+      "details": {
+        "modelsCount": 32,
+        "cateringSectionsCount": 9,
+        "entrancePhotosCount": 5,
+        "entranceVideosCount": 4,
+        "stageVideosCount": 6
+      },
+      "timestamp": "2026-12-08T09:30:46.853Z"
+    },
+    {
+      "id": "LOG-98D99D55",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-08T09:10:24.817Z"
+    },
+    {
+      "id": "LOG-4F02C31E",
+      "action": "SITE_CONFIG_UPDATED",
+      "details": {
+        "modelsCount": 32,
+        "cateringSectionsCount": 9,
+        "entrancePhotosCount": 5,
+        "entranceVideosCount": 4,
+        "stageVideosCount": 6
+      },
+      "timestamp": "2026-12-08T06:04:10.956Z"
+    },
+    {
+      "id": "LOG-BFD6B462",
+      "action": "SITE_CONFIG_UPDATED",
+      "details": {
+        "modelsCount": 32,
+        "cateringSectionsCount": 9,
+        "entrancePhotosCount": 5,
+        "entranceVideosCount": 4,
+        "stageVideosCount": 6
+      },
+      "timestamp": "2026-12-08T06:03:56.224Z"
+    },
+    {
+      "id": "LOG-29C6DA9C",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-08T06:03:45.918Z"
+    },
+    {
+      "id": "LOG-2035FADD",
+      "action": "SITE_CONFIG_UPDATED",
+      "details": {
+        "modelsCount": 32,
+        "cateringSectionsCount": 9
+      },
+      "timestamp": "2026-12-08T04:45:55.201Z"
+    },
+    {
+      "id": "LOG-B109A1E0",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-08T04:41:35.446Z"
+    },
+    {
+      "id": "LOG-0A483D58",
+      "action": "ADMIN_LOGIN_FAILED",
+      "details": {
+        "ip": "::1"
+      },
+      "timestamp": "2026-12-08T04:41:25.151Z"
+    },
+    {
+      "id": "LOG-B8592D26",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-07T16:29:48.552Z"
+    },
+    {
+      "id": "LOG-5F128EE7",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-07T16:08:24.063Z"
+    },
+    {
+      "id": "LOG-CA514C32",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-07T09:54:18.023Z"
+    },
+    {
+      "id": "LOG-824B4C7C",
+      "action": "REVIEW_SUBMITTED",
+      "details": {
+        "reviewId": "REV-6EC10E",
+        "reviewerName": "Dhinesh",
+        "retentionDays": 45
+      },
+      "timestamp": "2026-12-07T09:35:59.176Z"
+    },
+    {
+      "id": "LOG-65C9AFBB",
+      "action": "REVIEW_DELETED",
+      "details": {
+        "reviewId": "REV-92229C"
+      },
+      "timestamp": "2026-12-07T09:32:35.018Z"
+    },
+    {
+      "id": "LOG-83FCDF63",
+      "action": "REVIEW_SUBMITTED",
+      "details": {
+        "reviewId": "REV-92229C",
+        "reviewerName": "Test Family",
+        "retentionDays": 45
+      },
+      "timestamp": "2026-12-07T09:32:34.878Z"
+    },
+    {
+      "id": "LOG-0E567107",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-07T09:32:34.725Z"
+    },
+    {
+      "id": "LOG-A73642A7",
+      "action": "BOOKING_DELETED",
+      "details": {
+        "bookingId": "JSD-20261207-ABBD"
+      },
+      "timestamp": "2026-12-07T06:53:12.068Z"
+    },
+    {
+      "id": "LOG-24C6BEC9",
+      "action": "BOOKING_SUBMITTED",
+      "details": {
+        "bookingId": "JSD-20261207-ABBD",
+        "customer": "Verification Test Client",
+        "eventDate": "2026-12-28",
+        "serviceMode": "both"
+      },
+      "timestamp": "2026-12-07T06:53:11.998Z"
+    },
+    {
+      "id": "LOG-B82CC926",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-07T06:53:11.985Z"
+    },
+    {
+      "id": "LOG-ED008C23",
+      "action": "ADMIN_LOGIN_FAILED",
+      "details": {
+        "ip": "::1"
+      },
+      "timestamp": "2026-12-07T06:53:11.978Z"
+    },
+    {
+      "id": "LOG-4D728FCD",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-07T06:53:06.027Z"
+    }
+  ],
+  "siteConfig": {
+    "businessInfo": {
+      "name": "JAYAVEL WEDDING EVENTS & CATERING",
+      "shortBrand": "JSD",
+      "bannerTitle": "Jayavel Event Decorators & Catering Services",
+      "tagline": "Celebrate Your Moments. We Create the Memories.",
+      "secondaryTagline": "Create Memories... Forever...",
+      "location": "Dharmapuri, Tamil Nadu, India",
+      "leadership": {
+        "owner": "M. Jayavel",
+        "ownerRole": "Founder & Owner (Decorations & Catering)",
+        "coOwner": "J. Sudha",
+        "coOwnerRole": "Co-Owner"
+      },
+      "divisions": [
+        {
+          "id": "events",
+          "name": "Jayavel Wedding Events",
+          "focus": "Wedding Stage, Reception, Engagement, Birthday, Baby Shower, Haldi, Mehendi, Floral, Entrance & Lighting Decoration"
+        },
+        {
+          "id": "catering",
+          "name": "Jayavel Catering Service",
+          "focus": "Traditional South Indian & North Indian Veg and Non-Veg Wedding Feasts, Live Counters & Custom Event Menus"
+        }
+      ],
+      "contact": {
+        "primaryPhone": "6379253969",
+        "secondaryPhone": "6379920662",
+        "whatsappNumber": "916379253969",
+        "whatsappSecondary": "916379920662",
+        "emails": [
+          "jsdjayavel2260@gmail.com",
+          "suryajsd@gmail.com",
+          "dhineshjayavel35@gmail.com"
+        ],
+        "address": "RPRS Mahal, Near Government Engineering College, Teakadai, Settikarai Post, Dharmapuri - 636704, Tamil Nadu, India",
+        "mapsUrl": "https://maps.google.com/?q=RPRS+Mahal,+Near+Government+Engineering+College,+Teakadai,+Settikarai+Post,+Dharmapuri+636704",
+        "instagrams": [
+          {
+            "label": "Jayavel Decorators (@jayavel_decorators_dpi)",
+            "url": "https://www.instagram.com/jayavel_decorators_dpi/?hl=en"
+          },
+          {
+            "label": "Jayavel Catering (@jayavel_catering_dpi)",
+            "url": "https://www.instagram.com/jayavel_catering_dpi/?hl=en"
+          }
+        ]
+      },
+      "statsPlaceholders": [
+        {
+          "label": "Curated Stage Models",
+          "value": "32+",
+          "note": "Exact uploaded JSD stage designs",
+          "isPlaceholder": false
+        },
+        {
+          "label": "Events Celebrated",
+          "value": "[Editable in Admin]",
+          "note": "Placeholder — update with verified count",
+          "isPlaceholder": true
+        },
+        {
+          "label": "Service District",
+          "value": "Dharmapuri",
+          "note": "Tamil Nadu, India",
+          "isPlaceholder": false
+        },
+        {
+          "label": "Customer Satisfaction",
+          "value": "[Editable in Admin]",
+          "note": "Placeholder — update with verified rating",
+          "isPlaceholder": true
+        }
+      ]
+    },
+    "decorationModels": [
+      {
+        "id": "jsd-001",
+        "modelNo": "JSD - 001",
+        "title": "Royal Floral Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-01.jpeg",
+        "width": 1280,
+        "height": 853,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Primary 3D Hero Backdrop — Ivory pleats, circular floral arch, symmetrical glowing pillars & carved royal sofa."
+      },
+      {
+        "id": "jsd-002",
+        "modelNo": "JSD - 002",
+        "title": "Elegant Stage Design",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-02.jpeg",
+        "width": 1280,
+        "height": 963,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Gold lattice centerpiece with dual illuminated trellis panels and maroon-ivory scalloped pelmet."
+      },
+      {
+        "id": "jsd-003",
+        "modelNo": "JSD - 003",
+        "title": "Botanical Monogram Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Engagement",
+        "image": "/images/models/model-03.jpeg",
+        "width": 1280,
+        "height": 853,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Lush green botanical walls with suspended floral hoops, ivory center drape, and custom monogram."
+      },
+      {
+        "id": "jsd-004",
+        "modelNo": "JSD - 004",
+        "title": "Ivory Fairy-Light Arch Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-04.jpeg",
+        "width": 1280,
+        "height": 853,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Warm fairy-lit ivory curtains, red-white floral arch, twin urn planters, and golden carved sofa."
+      },
+      {
+        "id": "jsd-005",
+        "modelNo": "JSD - 005",
+        "title": "Floral Heart & Golden Kalash Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Engagement",
+        "image": "/images/models/model-05.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Vibrant floral heart backdrop flanked by carved golden ornamental panels and lotus accents."
+      },
+      {
+        "id": "jsd-006",
+        "modelNo": "JSD - 006",
+        "title": "Warm Champagne Curtain Stage",
+        "price": 15000,
+        "priceLabel": "₹15,000",
+        "priceType": "Starting From",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-06.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Classic warm fairy-light ivory drapes, crimson valances, and dark wood royal sofa."
+      },
+      {
+        "id": "jsd-007",
+        "modelNo": "JSD - 007",
+        "title": "Traditional Lamp & Floral Ring Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-07.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Green turf backdrop with floral halo ring, tall brass kuthuvilakku lamp, and glowing candle stands."
+      },
+      {
+        "id": "jsd-008",
+        "modelNo": "JSD - 008",
+        "title": "Pink Rose Wall & Chandelier Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Starting From",
+        "category": "Reception",
+        "image": "/images/models/model-08.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Rich pink floral center wall with monogram, golden chandeliers, and illuminated candle rods."
+      },
+      {
+        "id": "jsd-009",
+        "modelNo": "Model No : 9",
+        "title": "Baby Shower Celebration Stage",
+        "price": 15000,
+        "priceLabel": "₹15,000",
+        "priceType": "Package Price",
+        "category": "Birthday & Baby Shower",
+        "image": "/images/models/model-09.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Baby Shower Backdrop",
+          "Boy / Girl Signage",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Dedicated Baby Shower floral wall with Boy/Girl neon-gold rings, hanging wisteria, and royal sofa."
+      },
+      {
+        "id": "jsd-010",
+        "modelNo": "JSD - 010",
+        "title": "Ivory Blossom Ring & Edison Glow Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Starting From",
+        "category": "Reception",
+        "image": "/images/models/model-10.jpeg",
+        "width": 1280,
+        "height": 960,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "White-and-gold floral arch over emerald turf, suspended Edison bulbs, chandeliers, and candle stands."
+      },
+      {
+        "id": "jsd-011",
+        "modelNo": "JSD - 011",
+        "title": "Pastel Blush Heart Throne Stage",
+        "price": 15000,
+        "priceLabel": "₹15,000",
+        "priceType": "Starting From",
+        "category": "Engagement",
+        "image": "/images/models/model-11.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Soft blush-lavender drapes, colorful circular flower frame, and heart-backed couple throne sofa."
+      },
+      {
+        "id": "jsd-012",
+        "modelNo": "Model No. : 012",
+        "title": "Rose-Pink Swag & White Jaali Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Starting From",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-12.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "White carved pillars, gold jaali back panels, pendant bulbs over turf wall, and pink-ivory swag."
+      },
+      {
+        "id": "jsd-013",
+        "modelNo": "Model No. : 13",
+        "title": "Marigold & Crimson Heritage Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Haldi & Traditional",
+        "image": "/images/models/model-13.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Hanging yellow floral strings, golden lattice columns, and traditional red-yellow floral arch."
+      },
+      {
+        "id": "jsd-014",
+        "modelNo": "Model No. : 14",
+        "title": "Twin Floral Hearts Wing Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Starting From",
+        "category": "Reception",
+        "image": "/images/models/model-14.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Decoration",
+          "Stage Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "LED Screen",
+          "Extra Flowers",
+          "Custom Themes"
+        ],
+        "notes": "Sculpted white crescent wings framing interlocking yellow and red floral hearts."
+      },
+      {
+        "id": "jsd-015",
+        "modelNo": "Model No : 15",
+        "title": "Ivory Lotus Wings & Heart Arch",
+        "price": 15000,
+        "priceLabel": "₹15,000",
+        "priceType": "Package Price",
+        "category": "Engagement",
+        "image": "/images/models/model-15.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Heart Arch",
+          "Backlit Petal Wings",
+          "Sofa & Brass Lamps"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Warm backlit white sculpted wings with central red-white floral heart and golden valance."
+      },
+      {
+        "id": "jsd-016",
+        "modelNo": "Model No : 16",
+        "title": "Grand Chandelier & Multi-Pillar Stage",
+        "price": 30000,
+        "priceLabel": "₹30,000",
+        "priceType": "Package Price",
+        "category": "Reception",
+        "image": "/images/models/model-16.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Tiered Floral Pillars",
+          "Dual Chandeliers",
+          "Grand Sofa Setup"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Architectural ivory pillars with elevated floral planters, hanging Edison bulbs, and grand stage border."
+      },
+      {
+        "id": "jsd-017",
+        "modelNo": "Model No. : 17",
+        "title": "Square Floral Frame & Prism Light Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Reception",
+        "image": "/images/models/model-17.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Arch Frame",
+          "RGB Curtain Lighting",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Vibrant multi-tone LED curtain washes, rectangular floral gate, chandelier centerpiece, and pedestal blooms."
+      },
+      {
+        "id": "jsd-018",
+        "modelNo": "Model No. : 18",
+        "title": "Golden Sunburst Arches Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Starting From",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-18.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Golden Lattice Arches",
+          "Warm Stage Lighting",
+          "Heart Throne Sofa"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Radiating golden filigree curved panels topped with red-yellow-white floral cascades and warm uplighting."
+      },
+      {
+        "id": "jsd-019",
+        "modelNo": "Model No : 19",
+        "title": "Magenta Glow Pillar & Circular Arch Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Package Price",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-19.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Circular Arch",
+          "Illuminated Pillars",
+          "Sofa Setup"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Backlit pink lattice columns, lush green backdrop, red-white floral halo, and matching floral vases."
+      },
+      {
+        "id": "jsd-020",
+        "modelNo": "Model No : 20",
+        "title": "Edison Bulb Ring & Silver Drape Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Package Price",
+        "category": "Reception",
+        "image": "/images/models/model-20.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Ring Backdrop",
+          "Pendant Edison Lights",
+          "Grid Floral Frames"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Full circular floral frame with hanging warm filament bulbs and symmetric wooden grid floral side panels."
+      },
+      {
+        "id": "jsd-021",
+        "modelNo": "Model No : 21",
+        "title": "Triple Golden Hoop & Crystal Chandelier Stage",
+        "price": 30000,
+        "priceLabel": "₹30,000",
+        "priceType": "Package Price",
+        "category": "Reception",
+        "image": "/images/models/model-21.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Triple Gold Arch Frames",
+          "3 Crystal Chandeliers",
+          "Velvet Lounge Sofa"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Luxury triple metallic gold arch system adorned with lush palm-and-rose cascades and velvet bronze sofa."
+      },
+      {
+        "id": "jsd-022",
+        "modelNo": "Model No : 22",
+        "title": "Traditional Diya Statue & Jaali Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Package Price",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-22.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Traditional Decor Panels",
+          "Floral Ring",
+          "White Throne Sofa"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Saffron-gold ceiling swags, patterned white & gold jaali screens, floral ring, and traditional welcome statue."
+      },
+      {
+        "id": "jsd-023",
+        "modelNo": "Model No : 23",
+        "title": "Geometric Leaf Crown & Sunrise Arch Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Package Price",
+        "category": "Engagement",
+        "image": "/images/models/model-23.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Geometric Backdrop",
+          "Carved Throne Sofa",
+          "Floral Pedestals"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Golden geometric leaf motif over green backdrop flanked by warm amber arch screens."
+      },
+      {
+        "id": "jsd-024",
+        "modelNo": "Model No : 24",
+        "title": "Warm Pendant Halo & Amber Gate Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Package Price",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-24.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "White Floral Ring",
+          "Rope Edison Bulbs",
+          "Throne Sofa Setup"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "White-yellow floral ring with suspended filament lamps, green side niches, and golden drapes."
+      },
+      {
+        "id": "jsd-025",
+        "modelNo": "Model No : 25",
+        "title": "Saffron Silk & Twin Heart Floral Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Package Price",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-25.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Twin Floral Hearts",
+          "Saffron Backdrop",
+          "Royal Maroon Sofa"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Vibrant turmeric-gold drapery, carved white mandap frame, and interlocking red-white rose hearts."
+      },
+      {
+        "id": "jsd-026",
+        "modelNo": "Model No : 26",
+        "title": "Temple Bell Halo & Vintage Bicycle Stage",
+        "price": 30000,
+        "priceLabel": "₹30,000",
+        "priceType": "Package Price",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-26.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Hanging Brass Bells",
+          "Floral Ring & Bicycle Prop",
+          "Grand Sofa & Lamps"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Traditional hanging brass temple bells inside floral ring, white decorative floral bicycle, and brass diya."
+      },
+      {
+        "id": "jsd-027",
+        "modelNo": "Model No : 27",
+        "title": "Royal Peacock & Maroon Drape Stage",
+        "price": 30000,
+        "priceLabel": "₹30,000",
+        "priceType": "Package Price",
+        "category": "Mehendi & Traditional",
+        "image": "/images/models/model-27.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Twin Peacock Sculptures",
+          "Maroon Silk Draping",
+          "Floral Bicycles"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Green botanical peacock cutouts, rich maroon center swags, floral vases, and decorative white cycles."
+      },
+      {
+        "id": "jsd-028",
+        "modelNo": "Model No : 28",
+        "title": "Grid Blossom & Rose Wall Monogram Stage",
+        "price": 30000,
+        "priceLabel": "₹30,000",
+        "priceType": "Package Price",
+        "category": "Reception",
+        "image": "/images/models/model-28.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Rose Flower Wall",
+          "Gold Grid Floral Blocks",
+          "Chandeliers & Candles"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Pink floral center wall with monogram, gold grid shelves with square rose boxes, and warm chandeliers."
+      },
+      {
+        "id": "jsd-029",
+        "modelNo": "Model No : 29",
+        "title": "Emerald & Candlelight Courtyard Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Package Price",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-29.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Floral Arch",
+          "Twin Chandeliers",
+          "Tall Candle Stands"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Symmetrical green panels, dual golden chandeliers, candle pillar rows, and classic royal sofa."
+      },
+      {
+        "id": "jsd-030",
+        "modelNo": "Model No : 30",
+        "title": "Royal Petal Glow Stage",
+        "price": 35000,
+        "priceLabel": "₹35,000",
+        "priceType": "Package Price",
+        "category": "Reception",
+        "image": "/images/models/model-30.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Backlit Petal Panels",
+          "Crimson Velvet Backdrop",
+          "Ivory Modern Sofa"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Signature flagship glowing architectural petal backdrop over deep crimson drapes with luxury ivory sofa."
+      },
+      {
+        "id": "jsd-031",
+        "modelNo": "Model No : 31",
+        "title": "Blush Wisteria & Emerald Stage",
+        "price": 25000,
+        "priceLabel": "₹25,000",
+        "priceType": "Package Price",
+        "category": "Reception",
+        "image": "/images/models/model-31.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Pink Rose Wall",
+          "Cascading White Wisteria",
+          "Chandeliers & Brass Lamps"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Soft cascading wisteria blossoms over pink floral backdrop with golden sofa and colorful stage edge."
+      },
+      {
+        "id": "jsd-032",
+        "modelNo": "Model No : 32",
+        "title": "Ivory Triple-Pillar Floral Gate Stage",
+        "price": 20000,
+        "priceLabel": "₹20,000",
+        "priceType": "Package Price",
+        "category": "Wedding Stage",
+        "image": "/images/models/model-32.jpeg",
+        "width": 1280,
+        "height": 720,
+        "includes": [
+          "Plastic Flower Decoration",
+          "Champagne Ivory Drapes",
+          "Monogram & Sofa Setup"
+        ],
+        "addOns": [
+          "Veg & Non-Veg Catering",
+          "Sound System & Lighting"
+        ],
+        "notes": "Marked \"Plastic Flower Decoration\" on banner — warm ivory pleated curtains, triple floral gates, and couple monogram."
+      }
+    ],
+    "cateringSections": [
+      {
+        "id": "marriage-breakfast",
+        "title": "Marriage Breakfast",
+        "tamilLabel": "திருமண காலை உணவு (Tamil Nadu Traditional)",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/filter-coffee.jpg",
+        "vegItems": [
+          {
+            "id": "mb-v1",
+            "name": "Ghee Ven Pongal & Arachuvitta Sambar",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v2",
+            "name": "Soft Mallige Idli, Mini Uttapam & Medhu Vadai",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v3",
+            "name": "Poori with Urulaikizhangu Masala",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v4",
+            "name": "Rava Kesari / Pineapple Kesari & 3 Chutneys",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v5",
+            "name": "Kumbakonam / Dharmapuri Degree Filter Coffee",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "mb-nv1",
+            "name": "Soft Idli & Appam with Nattu Kozhi Kulambu",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "mb-nv2",
+            "name": "Idiyappam with Traditional Mutton Paya",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "mb-nv3",
+            "name": "Flaky Parotta with Chicken Salna",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "mb-nv4",
+            "name": "Pepper Egg Roast / Omelette Station",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "marriage-dinner",
+        "title": "Marriage Dinner",
+        "tamilLabel": "திருமண இரவு விருந்து (Tamil Nadu Traditional)",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/wedding-feast.jpg",
+        "vegItems": [
+          {
+            "id": "md-v1",
+            "name": "Traditional Tamil Nadu Banana Leaf Virundhu",
+            "tag": "Veg"
+          },
+          {
+            "id": "md-v2",
+            "name": "Coconut Milk Pulao / Kuska & Veg Kurma",
+            "tag": "Veg"
+          },
+          {
+            "id": "md-v3",
+            "name": "Aviyal, Vazhakkai Poriyal, Kootu & Appalam",
+            "tag": "Veg"
+          },
+          {
+            "id": "md-v4",
+            "name": "Arachuvitta Sambar, Milagu Rasam & Curd Rice",
+            "tag": "Veg"
+          },
+          {
+            "id": "md-v5",
+            "name": "Elaneer Payasam, Mysore Pak & Ice Cream",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "md-nv1",
+            "name": "Dharmapuri Seeraga Samba Mutton Biryani",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "md-nv2",
+            "name": "Seeraga Samba Chicken Biryani & Brinjal Gravy",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "md-nv3",
+            "name": "Crispy Chicken 65 & Pepper Chicken Fry",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "md-nv4",
+            "name": "Mutton Chukka with Parotta & Salna",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "reception-lunch",
+        "title": "Reception Lunch",
+        "tamilLabel": "வரவேற்பு மதிய விருந்து (Tamil Nadu Traditional)",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/south-indian-meals.jpg",
+        "vegItems": [
+          {
+            "id": "rl-v1",
+            "name": "Grand Banana Leaf Wedding Sadhya / Virundhu",
+            "tag": "Veg"
+          },
+          {
+            "id": "rl-v2",
+            "name": "Ghee Sambar Sadham, Vatha Kuzhambu & Rasam",
+            "tag": "Veg"
+          },
+          {
+            "id": "rl-v3",
+            "name": "Urulaikizhangu Kara Curry & Beans Usili",
+            "tag": "Veg"
+          },
+          {
+            "id": "rl-v4",
+            "name": "Paal Payasam, Jangiri & Hot Gulab Jamun",
+            "tag": "Veg"
+          },
+          {
+            "id": "rl-v5",
+            "name": "Thayir Pachadi, Pickle & Beeda",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "rl-nv1",
+            "name": "Special Mutton Dum Biryani with Onion Raita",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "rl-nv2",
+            "name": "Vanjaram / Vavval Tawa Fish Fry",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "rl-nv3",
+            "name": "Nattu Kozhi Varuval & Boiled Egg Masala",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "rl-nv4",
+            "name": "Mutton Pepper Roast & Chicken Lollipop",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "reception-dinner",
+        "title": "Reception Dinner",
+        "tamilLabel": "வரவேற்பு இரவு விருந்து (Tamil Nadu Traditional)",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/biryani.jpg",
+        "vegItems": [
+          {
+            "id": "rd-v1",
+            "name": "Live Kal Dosa, Podi Dosa & Idiyappam Counter",
+            "tag": "Veg"
+          },
+          {
+            "id": "rd-v2",
+            "name": "Parotta & Veg Salna / Chettinad Veg Kurma",
+            "tag": "Veg"
+          },
+          {
+            "id": "rd-v3",
+            "name": "Gobi 65, Veg Manchurian & Mini Vadai",
+            "tag": "Veg"
+          },
+          {
+            "id": "rd-v4",
+            "name": "Curd Rice with Pomegranate & Carrot Halwa",
+            "tag": "Veg"
+          },
+          {
+            "id": "rd-v5",
+            "name": "Kulfi / Scoop Ice Cream & Rose Milk",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "rd-nv1",
+            "name": "Seeraga Samba Chicken & Mutton Biryani",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "rd-nv2",
+            "name": "Kal Dosa / Parotta with Mutton Kari Kuzhambu",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "rd-nv3",
+            "name": "Chicken 65 Bone-in / Boneless & Pepper Fry",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "rd-nv4",
+            "name": "Egg Kothu Parotta Live Counter",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "birthday-menu",
+        "title": "Birthday Menu",
+        "tamilLabel": "பிறந்தநாள் விருந்து (Tamil Nadu Special)",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/gulab-jamun.jpg",
+        "vegItems": [
+          {
+            "id": "bd-v1",
+            "name": "Tamil Style Veg Pulao & Cauliflower 65",
+            "tag": "Veg"
+          },
+          {
+            "id": "bd-v2",
+            "name": "Mini Masala Dosa & Sambar Vadai",
+            "tag": "Veg"
+          },
+          {
+            "id": "bd-v3",
+            "name": "Sweet Corn, Veg Cutlet & Tomato Sauce",
+            "tag": "Veg"
+          },
+          {
+            "id": "bd-v4",
+            "name": "Hot Gulab Jamun with Vanilla / Butterscotch Ice Cream",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "bd-nv1",
+            "name": "Chicken Biryani & Boneless Chicken 65",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "bd-nv2",
+            "name": "Madurai Mutton Kola Urundai",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "bd-nv3",
+            "name": "Chicken Fried Rice & Chilli Chicken (Tamil Style)",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "bd-nv4",
+            "name": "Egg Masala & Pepper Chicken Bites",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "party-menu",
+        "title": "Party Menu",
+        "tamilLabel": "பார்ட்டி மெனு (Tamil Nadu Celebration)",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/chicken-65.jpg",
+        "vegItems": [
+          {
+            "id": "pt-v1",
+            "name": "Gobi 65, Mushroom Pepper Fry & Baby Corn Fry",
+            "tag": "Veg"
+          },
+          {
+            "id": "pt-v2",
+            "name": "Ghee Kuska, Parotta & Chettinad Veg Gravy",
+            "tag": "Veg"
+          },
+          {
+            "id": "pt-v3",
+            "name": "Curd Semiya / Bagalabath & Boondi Laddu",
+            "tag": "Veg"
+          },
+          {
+            "id": "pt-v4",
+            "name": "Fresh Fruit Custard & Badam Kheer",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "pt-nv1",
+            "name": "Chettinad Pepper Chicken & Chicken 65",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "pt-nv2",
+            "name": "Mutton Sukka Varuval & Fish Finger",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "pt-nv3",
+            "name": "Seeraga Samba Mutton / Chicken Biryani",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "pt-nv4",
+            "name": "Kothu Parotta with Chicken Salna",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "baby-shower-menu",
+        "title": "Baby Shower Menu",
+        "tamilLabel": "வளைகாப்பு / சீமந்தம் விருந்து (Tamil Nadu)",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/south-indian-meals.jpg",
+        "vegItems": [
+          {
+            "id": "bs-v1",
+            "name": "5-Variety Traditional Rice (Elumichai, Puli, Thengai, Thayir, Sakkarai Pongal)",
+            "tag": "Veg"
+          },
+          {
+            "id": "bs-v2",
+            "name": "Crispy Ulundhu Vadai & Masala Vadai",
+            "tag": "Veg"
+          },
+          {
+            "id": "bs-v3",
+            "name": "Aviyal, Potato Fry, Appalam & Mango Pachadi",
+            "tag": "Veg"
+          },
+          {
+            "id": "bs-v4",
+            "name": "Traditional Paal Payasam & Boondi Laddu",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "bs-nv1",
+            "name": "Seeraga Samba Chicken Biryani & Raita",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "bs-nv2",
+            "name": "Nattu Kozhi Roast & Mutton Kuzhambu with Rice",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "bs-nv3",
+            "name": "Egg Podimas & Chicken 65",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "bs-nv4",
+            "name": "Fish Curry & Crispy Fish Fry",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "snacks-menu",
+        "title": "Snacks & Catering Staff Pricing",
+        "tamilLabel": "சிற்றுண்டி & பணியாளர் கட்டண விவரம்",
+        "region": "Tamil Nadu",
+        "image": "/images/catering/chaat-counter.jpg",
+        "isSnacksWithPricing": true,
+        "pricingDetails": {
+          "sampleGuests": 1500,
+          "salaryPerCateringPerson": 1000,
+          "recommendedStaffFor1500": 25,
+          "packages": [
+            {
+              "label": "Veg Snacks Service (Per 1,500 People Scale)",
+              "staffNote": "Catering Person Salary: ₹1,000 / person (e.g., 25 servers = ₹25,000 service charge)",
+              "snackNote": "Configurable per-plate snacks rate finalized with M. Jayavel based on chosen items"
+            },
+            {
+              "label": "Veg + Non-Veg Grand Snacks (Per 1,500 People Scale)",
+              "staffNote": "Catering Person Salary: ₹1,000 / person (1,500 guests scale with dedicated live-fry & serving team)",
+              "snackNote": "Includes hot live counters, tea/coffee & disposable / leaf serving arrangement"
+            }
+          ]
+        },
+        "vegItems": [
+          {
+            "id": "sn-v1",
+            "name": "Hot Medhu Vadai, Onion Bajji & Vazhakkai Bajji",
+            "tag": "Veg"
+          },
+          {
+            "id": "sn-v2",
+            "name": "Kara Pori, Sundal & Murukku Welcome Packs",
+            "tag": "Veg"
+          },
+          {
+            "id": "sn-v3",
+            "name": "Crispy Veg Samosa, Veg Puff & Cutlet",
+            "tag": "Veg"
+          },
+          {
+            "id": "sn-v4",
+            "name": "Degree Filter Coffee, Masala Chai & Badam Milk",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "sn-nv1",
+            "name": "Chicken 65 Skewers & Pepper Chicken Pops",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "sn-nv2",
+            "name": "Madurai Mutton Kola Urundai Bites",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "sn-nv3",
+            "name": "Hot Egg Bonda & Bakery Egg Puff",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "sn-nv4",
+            "name": "Crispy Fish Fingers & Mint Dip",
+            "tag": "Non-Veg"
+          }
+        ]
+      },
+      {
+        "id": "north-indian-food",
+        "title": "North Indian Food (Separate Section)",
+        "tamilLabel": "நார்த் இந்தியன் உணவு (தனிப் பிரிவு)",
+        "region": "North Indian",
+        "image": "/images/catering/paneer-naan.jpg",
+        "vegItems": [
+          {
+            "id": "ni-v1",
+            "name": "Butter Naan, Garlic Naan & Tandoori Roti",
+            "tag": "Veg"
+          },
+          {
+            "id": "ni-v2",
+            "name": "Paneer Butter Masala & Kadai Paneer",
+            "tag": "Veg"
+          },
+          {
+            "id": "ni-v3",
+            "name": "Dal Makhani, Jeera Pulao & Veg Dum Biryani",
+            "tag": "Veg"
+          },
+          {
+            "id": "ni-v4",
+            "name": "Chole Bhature, Gobi Manchurian & Rasmalai",
+            "tag": "Veg"
+          }
+        ],
+        "nonVegItems": [
+          {
+            "id": "ni-nv1",
+            "name": "Classic Butter Chicken & Chicken Tikka Masala",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "ni-nv2",
+            "name": "Mutton Rogan Josh & Kadai Chicken",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "ni-nv3",
+            "name": "Tandoori Chicken & Chicken Malai Tikka",
+            "tag": "Non-Veg"
+          },
+          {
+            "id": "ni-nv4",
+            "name": "Hyderabadi / Mughlai Chicken Dum Biryani",
+            "tag": "Non-Veg"
+          }
+        ]
+      }
+    ],
+    "additionalFoodItems": [
+      {
+        "id": "add-banana",
+        "name": "Banana (வாழைப்பழம்)",
+        "tag": "Additional"
+      },
+      {
+        "id": "add-water",
+        "name": "Water Bottle (தண்ணீர் பாட்டில்)",
+        "tag": "Additional"
+      },
+      {
+        "id": "add-payasam",
+        "name": "Payasam (பாயசம்)",
+        "tag": "Additional"
+      },
+      {
+        "id": "add-1796722823999",
+        "name": "Bread Halwa (பிரெட் அல்வா)",
+        "tag": "Additional"
+      },
+      {
+        "id": "add-1796722837282",
+        "name": "Ice Cream ( ஐஸ்கிரீம்)",
+        "tag": "Additional"
+      },
+      {
+        "id": "add-1796723045597",
+        "name": "Elaneer (Tender Coconut) Payasam ( இளநீர் பாயாசம்)",
+        "tag": "Additional"
+      },
+      {
+        "id": "add-1796723097690",
+        "name": "Welcome Drinks (வரவேற்பு பானங்க)",
+        "tag": "Additional"
+      }
+    ],
+    "cateringStaffSalary": 1050,
+    "entrancePhotos": [
+      {
+        "id": "ent-photo-1",
+        "title": "Botanical Urn & Floral Pedestal Welcome",
+        "subtitle": "White fluted urn planter with fresh yellow, white & violet blooms against lush green backdrop",
+        "image": "/images/entrance/entrance-1-urn-planter.jpg",
+        "width": 770,
+        "height": 1024,
+        "category": "Entrance Planters"
+      },
+      {
+        "id": "ent-photo-2",
+        "title": "Royal Welcome Corridor & Kalash Statues",
+        "subtitle": "Red carpet walkway, traditional welcome water-pot statues, pleated ivory & crimson drapes, overhead canopy",
+        "image": "/images/entrance/entrance-2-welcome-corridor.jpg",
+        "width": 1024,
+        "height": 770,
+        "category": "Grand Corridor"
+      },
+      {
+        "id": "ent-photo-3",
+        "title": "Auspicious Ganesha Welcome Altar",
+        "subtitle": "Silver Ganesha centerpiece with marigold hanging strings and golden hexagonal floral stands",
+        "image": "/images/entrance/entrance-3-ganesha-altar.jpg",
+        "width": 770,
+        "height": 1024,
+        "category": "Welcome Altar"
+      },
+      {
+        "id": "ent-photo-4",
+        "title": "Warm Fairy-Light Tunnel Canopy",
+        "subtitle": "Glowing golden string-light archway spanning the venue entrance driveway for evening receptions",
+        "image": "/images/entrance/entrance-4-fairy-tunnel.jpg",
+        "width": 460,
+        "height": 1024,
+        "category": "Lighting Tunnel"
+      },
+      {
+        "id": "ent-photo-5",
+        "title": "Traditional Banana-Tree & Floral Canopy Arch",
+        "subtitle": "Auspicious plantain trees flanking the warm light tunnel beneath cascading floral ceiling drops",
+        "image": "/images/entrance/entrance-5-banana-canopy.jpg",
+        "width": 770,
+        "height": 1024,
+        "category": "Traditional Gate"
+      }
+    ],
+    "entranceVideos": [
+      {
+        "id": "ent-vid-1",
+        "title": "Entrance Walkthrough Video 1",
+        "description": "Live venue entrance setup showcase by Jayavel Event Decorators.",
+        "src": "/videos/entrance/entrance-video-1.mp4",
+        "poster": "/images/entrance/entrance-2-welcome-corridor.jpg"
+      },
+      {
+        "id": "ent-vid-2",
+        "title": "Entrance Walkthrough Video 2",
+        "description": "Evening entrance lighting canopy and welcome corridor in motion.",
+        "src": "/videos/entrance/entrance-video-2.mp4",
+        "poster": "/images/entrance/entrance-4-fairy-tunnel.jpg"
+      },
+      {
+        "id": "ent-vid-3",
+        "title": "Entrance Walkthrough Video 3",
+        "description": "Traditional floral and auspicious entrance styling details.",
+        "src": "/videos/entrance/entrance-video-3.mp4",
+        "poster": "/images/entrance/entrance-5-banana-canopy.jpg"
+      },
+      {
+        "id": "ent-vid-4",
+        "title": "Entrance Walkthrough Video 4",
+        "description": "Complete guest arrival corridor and ceremonial welcome setup.",
+        "src": "/videos/entrance/entrance-video-4.mp4",
+        "poster": "/images/entrance/entrance-3-ganesha-altar.jpg"
+      }
+    ],
+    "stageVideos": [
+      {
+        "id": "stage-vid-1",
+        "title": "Decor 1 — Royal Floral Stage Walkthrough",
+        "description": "Live stage video showcase for Model JSD - 001 featuring ivory pleats, circular floral arch, and illuminated pillars.",
+        "src": "/videos/decorations/decor-1.mp4",
+        "model": {
+          "id": "jsd-001",
+          "modelNo": "JSD - 001",
+          "title": "Royal Floral Stage",
+          "price": 20000,
+          "priceLabel": "₹20,000",
+          "priceType": "Starting From",
+          "category": "Wedding Stage",
+          "image": "/images/models/model-01.jpeg",
+          "width": 1280,
+          "height": 853,
+          "includes": [
+            "Floral Decoration",
+            "Stage Lighting",
+            "Sofa Setup"
+          ],
+          "addOns": [
+            "LED Screen",
+            "Extra Flowers",
+            "Custom Themes"
+          ],
+          "notes": "Primary 3D Hero Backdrop — Ivory pleats, circular floral arch, symmetrical glowing pillars & carved royal sofa."
+        }
+      },
+      {
+        "id": "stage-vid-2",
+        "title": "Decor 2 — Elegant Stage Design Walkthrough",
+        "description": "Live stage video showcase for Model JSD - 002 featuring golden lattice center panel and warm dual trellis lighting.",
+        "src": "/videos/decorations/decor-2.mp4",
+        "model": {
+          "id": "jsd-002",
+          "modelNo": "JSD - 002",
+          "title": "Elegant Stage Design",
+          "price": 20000,
+          "priceLabel": "₹20,000",
+          "priceType": "Starting From",
+          "category": "Wedding Stage",
+          "image": "/images/models/model-02.jpeg",
+          "width": 1280,
+          "height": 963,
+          "includes": [
+            "Floral Decoration",
+            "Stage Lighting",
+            "Sofa Setup"
+          ],
+          "addOns": [
+            "LED Screen",
+            "Extra Flowers",
+            "Custom Themes"
+          ],
+          "notes": "Gold lattice centerpiece with dual illuminated trellis panels and maroon-ivory scalloped pelmet."
+        }
+      },
+      {
+        "id": "stage-vid-4",
+        "title": "Decor 4 — Ivory Fairy-Light Arch Walkthrough",
+        "description": "Live stage video showcase for Model JSD - 004 with warm fairy-lit curtains, floral arch, and golden carved sofa.",
+        "src": "/videos/decorations/decor-4.mp4",
+        "model": {
+          "id": "jsd-004",
+          "modelNo": "JSD - 004",
+          "title": "Ivory Fairy-Light Arch Stage",
+          "price": 20000,
+          "priceLabel": "₹20,000",
+          "priceType": "Starting From",
+          "category": "Wedding Stage",
+          "image": "/images/models/model-04.jpeg",
+          "width": 1280,
+          "height": 853,
+          "includes": [
+            "Floral Decoration",
+            "Stage Lighting",
+            "Sofa Setup"
+          ],
+          "addOns": [
+            "LED Screen",
+            "Extra Flowers",
+            "Custom Themes"
+          ],
+          "notes": "Warm fairy-lit ivory curtains, red-white floral arch, twin urn planters, and golden carved sofa."
+        }
+      },
+      {
+        "id": "stage-vid-5",
+        "title": "Decor 5 — Floral Heart & Golden Kalash Walkthrough",
+        "description": "Live stage video showcase for Model JSD - 005 featuring vibrant floral heart centerpiece and ornamental kalash panels.",
+        "src": "/videos/decorations/decor-5.mp4",
+        "model": {
+          "id": "jsd-005",
+          "modelNo": "JSD - 005",
+          "title": "Floral Heart & Golden Kalash Stage",
+          "price": 20000,
+          "priceLabel": "₹20,000",
+          "priceType": "Starting From",
+          "category": "Engagement",
+          "image": "/images/models/model-05.jpeg",
+          "width": 1280,
+          "height": 720,
+          "includes": [
+            "Floral Decoration",
+            "Stage Lighting",
+            "Sofa Setup"
+          ],
+          "addOns": [
+            "LED Screen",
+            "Extra Flowers",
+            "Custom Themes"
+          ],
+          "notes": "Vibrant floral heart backdrop flanked by carved golden ornamental panels and lotus accents."
+        }
+      },
+      {
+        "id": "stage-vid-6",
+        "title": "Decor 6 — Warm Champagne Curtain Walkthrough",
+        "description": "Live stage video showcase for Model JSD - 006 with warm champagne fairy curtains, crimson valance, and royal sofa.",
+        "src": "/videos/decorations/decor-6.mp4",
+        "model": {
+          "id": "jsd-006",
+          "modelNo": "JSD - 006",
+          "title": "Warm Champagne Curtain Stage",
+          "price": 15000,
+          "priceLabel": "₹15,000",
+          "priceType": "Starting From",
+          "category": "Wedding Stage",
+          "image": "/images/models/model-06.jpeg",
+          "width": 1280,
+          "height": 720,
+          "includes": [
+            "Floral Decoration",
+            "Stage Lighting",
+            "Sofa Setup"
+          ],
+          "addOns": [
+            "LED Screen",
+            "Extra Flowers",
+            "Custom Themes"
+          ],
+          "notes": "Classic warm fairy-light ivory drapes, crimson valances, and dark wood royal sofa."
+        }
+      },
+      {
+        "id": "stage-vid-13",
+        "title": "Decor 13 — Marigold & Crimson Heritage Walkthrough",
+        "description": "Live stage video showcase for Model No. : 13 featuring yellow floral garlands, golden jaali columns, and floral arch.",
+        "src": "/videos/decorations/decor-13.mp4",
+        "model": {
+          "id": "jsd-013",
+          "modelNo": "Model No. : 13",
+          "title": "Marigold & Crimson Heritage Stage",
+          "price": 20000,
+          "priceLabel": "₹20,000",
+          "priceType": "Starting From",
+          "category": "Haldi & Traditional",
+          "image": "/images/models/model-13.jpeg",
+          "width": 1280,
+          "height": 720,
+          "includes": [
+            "Floral Decoration",
+            "Stage Lighting",
+            "Sofa Setup"
+          ],
+          "addOns": [
+            "LED Screen",
+            "Extra Flowers",
+            "Custom Themes"
+          ],
+          "notes": "Hanging yellow floral strings, golden lattice columns, and traditional red-yellow floral arch."
+        }
+      }
+    ],
+    "updatedAt": "2026-12-08T09:47:21.130Z"
+  }
+}

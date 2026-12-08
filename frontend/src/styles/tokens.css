@@ -1,0 +1,84 @@
+:root {
+  /* Primary Palette — Warm Ivory & Champagne Gold (Light Theme) */
+  --bg-ivory: #F5F0E6;
+  --bg-cream: #E8DDC9;
+  --bg-card: #FFFDF8;
+  --bg-frame: #EFE7D8;
+  --bg-glass: rgba(255, 253, 248, 0.84);
+  --bg-glass-strong: rgba(255, 253, 248, 0.94);
+  --bg-header: rgba(255, 253, 248, 0.90);
+  --bg-gradient-panel: linear-gradient(135deg, rgba(255, 253, 248, 0.96) 0%, rgba(232, 221, 201, 0.72) 100%);
+  --bg-backdrop-overlay: radial-gradient(circle at 25% 20%, rgba(255, 253, 248, 0.58) 0%, rgba(245, 240, 230, 0.82) 55%, rgba(232, 221, 201, 0.92) 100%);
+  --bg-carousel-stage: radial-gradient(circle at center, rgba(255, 253, 248, 0.92) 0%, rgba(232, 221, 201, 0.55) 100%);
+
+  /* Accents */
+  --accent-gold: #B08D57;
+  --accent-gold-light: #C9A978;
+  --accent-gold-dark: #8C6B3B;
+  --accent-rose: #A77B65;
+  --accent-rose-soft: rgba(167, 123, 101, 0.14);
+
+  /* Typography Colors */
+  --text-espresso: #29231F;
+  --text-warm-grey: #81766B;
+  --text-muted: #685E54;
+
+  /* Borders & Dividers */
+  --border-sand: #D8C9B5;
+  --border-gold: rgba(176, 141, 87, 0.42);
+
+  /* Shadows & Gradients */
+  --shadow-soft: 0 12px 32px rgba(41, 35, 31, 0.08);
+  --shadow-elevated: 0 24px 56px rgba(41, 35, 31, 0.14);
+  --gradient-gold: linear-gradient(135deg, #B08D57 0%, #CCA973 50%, #96723F 100%);
+  --gradient-ivory: linear-gradient(180deg, rgba(245, 240, 230, 0.9) 0%, rgba(232, 221, 201, 0.82) 100%);
+
+  /* Font Families */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --container-max: 1280px;
+  --nav-height: 78px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Dark Theme — Obsidian Espresso & Champagne Gold */
+  --bg-ivory: #161210;
+  --bg-cream: #241D19;
+  --bg-card: #1E1815;
+  --bg-frame: #271F1B;
+  --bg-glass: rgba(28, 22, 19, 0.84);
+  --bg-glass-strong: rgba(24, 19, 16, 0.95);
+  --bg-header: rgba(22, 18, 16, 0.92);
+  --bg-gradient-panel: linear-gradient(135deg, rgba(36, 29, 25, 0.95) 0%, rgba(24, 19, 16, 0.90) 100%);
+  --bg-backdrop-overlay: radial-gradient(circle at 25% 20%, rgba(28, 22, 19, 0.65) 0%, rgba(22, 18, 16, 0.86) 55%, rgba(16, 13, 11, 0.95) 100%);
+  --bg-carousel-stage: radial-gradient(circle at center, rgba(38, 30, 26, 0.92) 0%, rgba(20, 16, 14, 0.78) 100%);
+
+  --accent-gold: #C9A56B;
+  --accent-gold-light: #DFBD82;
+  --accent-gold-dark: #E2BF84;
+  --accent-rose: #DFA68F;
+  --accent-rose-soft: rgba(223, 166, 143, 0.16);
+
+  --text-espresso: #F5EFE6;
+  --text-warm-grey: #C5B8A8;
+  --text-muted: #D5C8B8;
+
+  --border-sand: #3E332B;
+  --border-gold: rgba(201, 165, 107, 0.48);
+
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.36);
+  --shadow-elevated: 0 24px 56px rgba(0, 0, 0, 0.56);
+}
