@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://frontend-three-ochre-11.vercel.app/sitemap.xml

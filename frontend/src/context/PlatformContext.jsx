@@ -17,6 +17,27 @@ export function PlatformProvider({ children }) {
   const [immersivePreview, setImmersivePreview] = useState(false);
   const [manualBgIndex, setManualBgIndex] = useState(null); // null = automatic section transitions
   const [portalInfoOpen, setPortalInfoOpen] = useState(false);
+  const [language, setLanguageState] = useState(() => {
+    const saved = localStorage.getItem('jayavel-lang') || 'en';
+    document.documentElement.lang = saved === 'ta' ? 'ta' : 'en';
+    return saved;
+  });
+
+  const setLanguage = useCallback((lang) => {
+    const next = lang === 'ta' ? 'ta' : 'en';
+    localStorage.setItem('jayavel-lang', next);
+    document.documentElement.lang = next;
+    setLanguageState(next);
+  }, []);
+
+  const toggleLanguage = useCallback(() => {
+    setLanguageState((prev) => {
+      const next = prev === 'en' ? 'ta' : 'en';
+      localStorage.setItem('jayavel-lang', next);
+      document.documentElement.lang = next;
+      return next;
+    });
+  }, []);
 
   // Live Admin-editable website configuration
   const [siteBusinessInfo, setSiteBusinessInfo] = useState(BUSINESS_INFO);
@@ -137,6 +158,9 @@ export function PlatformProvider({ children }) {
         setPortalInfoOpen,
         theme,
         toggleTheme,
+        language,
+        setLanguage,
+        toggleLanguage,
         siteBusinessInfo,
         siteModels,
         siteCateringSections,

@@ -29,7 +29,9 @@ export function BookingSection() {
     bookingServiceMode,
     setBookingServiceMode,
     siteModels: JSD_MODELS,
-    siteBusinessInfo: BUSINESS_INFO
+    siteBusinessInfo: BUSINESS_INFO,
+    cateringStaffSalary = 1000,
+    language = 'en'
   } = usePlatform();
 
   const [step, setStep] = useState(0);
@@ -180,8 +182,12 @@ export function BookingSection() {
     <section id="booking" className="section-shell">
       <div className="section-container">
         <div className="glass-panel-strong" style={{ padding: 'clamp(1.25rem, 4vw, 3rem)' }}>
-          <span className="section-eyebrow">Live Customer Booking System</span>
-          <h2 className="section-title">Book Your Event With Jayavel</h2>
+          <span className="section-eyebrow">
+            {language === 'ta' ? 'அதிகாரப்பூர்வ முன்பதிவு' : 'Live Customer Booking System'}
+          </span>
+          <h2 className="section-title">
+            {language === 'ta' ? 'உங்கள் திருமணம் / விழாவை முன்பதிவு செய்யுங்கள்' : 'Book Your Event With Jayavel'}
+          </h2>
           <p className="section-subtitle" style={{ marginBottom: '1.5rem' }}>
             Submit your enquiry for Decoration Only, Catering Only, or Both Services. Every booking
             receives a unique ID and stays pending until Owner M. Jayavel &amp; Co-Owner J. Sudha
@@ -300,13 +306,25 @@ export function BookingSection() {
                 {step === 0 && (
                   <div>
                     <h3 style={{ fontSize: '1.25rem', marginBottom: '0.85rem' }}>
-                      Step 1 — Select Services Needed
+                      {language === 'ta' ? 'படி 1 — தேவையான சேவைகளைத் தேர்ந்தெடுக்கவும்' : 'Step 1 — Select Services Needed'}
                     </h3>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 210px), 1fr))', gap: '0.85rem' }}>
                       {[
-                        { id: 'decoration', title: 'Decoration Only', desc: 'Select from 32 JSD stage designs, lighting & floral setups.' },
-                        { id: 'catering', title: 'Catering Only', desc: 'Veg & Non-Veg wedding feasts, live counters & sweets.' },
-                        { id: 'both', title: 'Both Decoration & Catering', desc: 'Complete end-to-end event coordination by Jayavel.' }
+                        {
+                          id: 'decoration',
+                          title: language === 'ta' ? 'அலங்காரம் மட்டும்' : 'Decoration Only',
+                          desc: language === 'ta' ? '32 JSD மேடை மாடல்கள், விளக்குகள் & பூ அலங்காரம்.' : 'Select from 32 JSD stage designs, lighting & floral setups.'
+                        },
+                        {
+                          id: 'catering',
+                          title: language === 'ta' ? 'சமையல் மட்டும்' : 'Catering Only',
+                          desc: language === 'ta' ? 'சைவம் & அசைவம் திருமண விருந்து, லைவ் கவுண்டர்கள் & இனிப்புகள்.' : 'Veg & Non-Veg wedding feasts, live counters & sweets.'
+                        },
+                        {
+                          id: 'both',
+                          title: language === 'ta' ? 'அலங்காரம் & சமையல் இரண்டும்' : 'Both Decoration & Catering',
+                          desc: language === 'ta' ? 'ஜெயவேல் குழுவின் முழுமையான விழா ஒருங்கிணைப்பு.' : 'Complete end-to-end event coordination by Jayavel.'
+                        }
                       ].map((opt) => (
                         <button
                           key={opt.id}
@@ -340,40 +358,40 @@ export function BookingSection() {
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '1rem' }}>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Full Name *
+                        {language === 'ta' ? 'முழுப் பெயர் *' : 'Full Name *'}
                       </label>
                       <input
                         style={inputStyle}
                         value={form.fullName}
                         onChange={(e) => updateField('fullName', e.target.value)}
-                        placeholder="Enter your full name"
+                        placeholder={language === 'ta' ? 'உங்கள் முழுப் பெயரை உள்ளிடவும்' : 'Enter your full name'}
                       />
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Mobile Number *
+                        {language === 'ta' ? 'மொபைல் எண் *' : 'Mobile Number *'}
                       </label>
                       <input
                         style={inputStyle}
                         value={form.mobile}
                         onChange={(e) => updateField('mobile', e.target.value)}
-                        placeholder="10-digit mobile number"
+                        placeholder={language === 'ta' ? '10 இலக்க மொபைல் எண்' : '10-digit mobile number'}
                       />
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        WhatsApp Number
+                        {language === 'ta' ? 'வாட்ஸ்அப் எண்' : 'WhatsApp Number'}
                       </label>
                       <input
                         style={inputStyle}
                         value={form.whatsapp}
                         onChange={(e) => updateField('whatsapp', e.target.value)}
-                        placeholder="Same as mobile if blank"
+                        placeholder={language === 'ta' ? 'காலியாக விட்டால் மொபைல் எண்ணே எடுத்துக்கொள்ளப்படும்' : 'Same as mobile if blank'}
                       />
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Email Address
+                        {language === 'ta' ? 'மின்னஞ்சல் முகவரி' : 'Email Address'}
                       </label>
                       <input
                         type="email"
@@ -390,25 +408,27 @@ export function BookingSection() {
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 210px), 1fr))', gap: '1rem' }}>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Event Type
+                        {language === 'ta' ? 'நிகழ்ச்சி வகை' : 'Event Type'}
                       </label>
                       <select
                         style={inputStyle}
                         value={form.eventType}
                         onChange={(e) => updateField('eventType', e.target.value)}
                       >
-                        <option>Wedding Stage &amp; Reception</option>
-                        <option>Reception</option>
-                        <option>Engagement</option>
-                        <option>Baby Shower</option>
-                        <option>Birthday</option>
-                        <option>Haldi / Mehendi</option>
-                        <option>Custom Event</option>
+                        <option value="Wedding Stage & Reception">
+                          {language === 'ta' ? 'திருமண மேடை & வரவேற்பு' : 'Wedding Stage & Reception'}
+                        </option>
+                        <option value="Reception">{language === 'ta' ? 'வரவேற்பு' : 'Reception'}</option>
+                        <option value="Engagement">{language === 'ta' ? 'நிச்சயதார்த்தம்' : 'Engagement'}</option>
+                        <option value="Baby Shower">{language === 'ta' ? 'வளைகாப்பு' : 'Baby Shower'}</option>
+                        <option value="Birthday">{language === 'ta' ? 'பிறந்தநாள்' : 'Birthday'}</option>
+                        <option value="Haldi / Mehendi">{language === 'ta' ? 'ஹல்தி / மெஹந்தி' : 'Haldi / Mehendi'}</option>
+                        <option value="Custom Event">{language === 'ta' ? 'மற்ற நிகழ்ச்சிகள்' : 'Custom Event'}</option>
                       </select>
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Event Date *
+                        {language === 'ta' ? 'நிகழ்ச்சி தேதி *' : 'Event Date *'}
                       </label>
                       <input
                         type="date"
@@ -419,18 +439,18 @@ export function BookingSection() {
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Event Time / Muhurtham
+                        {language === 'ta' ? 'நிகழ்ச்சி நேரம் / முகூர்த்தம்' : 'Event Time / Muhurtham'}
                       </label>
                       <input
                         style={inputStyle}
                         value={form.eventTime}
                         onChange={(e) => updateField('eventTime', e.target.value)}
-                        placeholder="e.g., 6:00 PM / 7:30 AM"
+                        placeholder={language === 'ta' ? 'எ.கா., மாலை 6:00 / காலை 7:30' : 'e.g., 6:00 PM / 7:30 AM'}
                       />
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Estimated Guest Count
+                        {language === 'ta' ? 'உத்தேச விருந்தினர் எண்ணிக்கை' : 'Estimated Guest Count'}
                       </label>
                       <input
                         type="number"
@@ -442,24 +462,24 @@ export function BookingSection() {
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Venue / Mandapam Name
+                        {language === 'ta' ? 'மண்டபம் / இடத்தின் பெயர்' : 'Venue / Mandapam Name'}
                       </label>
                       <input
                         style={inputStyle}
                         value={form.venueName}
                         onChange={(e) => updateField('venueName', e.target.value)}
-                        placeholder="Marriage hall or venue name"
+                        placeholder={language === 'ta' ? 'திருமண மண்டபம் அல்லது இடத்தின் பெயர்' : 'Marriage hall or venue name'}
                       />
                     </div>
                     <div>
                       <label style={{ display: 'block', fontSize: '0.84rem', fontWeight: 600, marginBottom: '0.3rem' }}>
-                        Town / Location
+                        {language === 'ta' ? 'ஊர் / இடம்' : 'Town / Location'}
                       </label>
                       <input
                         style={inputStyle}
                         value={form.eventLocation}
                         onChange={(e) => updateField('eventLocation', e.target.value)}
-                        placeholder="Dharmapuri / Nearby area"
+                        placeholder={language === 'ta' ? 'தருமபுரி / அருகிலுள்ள பகுதி' : 'Dharmapuri / Nearby area'}
                       />
                     </div>
                   </div>
@@ -609,6 +629,32 @@ export function BookingSection() {
                       </div>
                     </div>
 
+                    {bookingServiceMode !== 'decoration' && (() => {
+                      const guests = Math.max(1, Number(form.guestCount || 300));
+                      const staffCount = Math.max(5, Math.ceil(guests / 50));
+                      const totalStaffSalary = staffCount * Number(cateringStaffSalary || 1000);
+                      return (
+                        <div
+                          style={{
+                            background: 'var(--bg-ivory)',
+                            padding: '0.9rem 1rem',
+                            borderRadius: '12px',
+                            border: '1px solid var(--border-gold)',
+                            fontSize: '0.86rem'
+                          }}
+                        >
+                          <strong style={{ color: 'var(--accent-gold-dark)' }}>
+                            Catering Staff Salary Details
+                          </strong>
+                          <div style={{ marginTop: '0.35rem', color: 'var(--text-espresso)' }}>
+                            Estimated Staff: <strong>{staffCount} persons</strong> (for {guests.toLocaleString('en-IN')} guests) ·{' '}
+                            Rate: <strong>₹{Number(cateringStaffSalary || 1000).toLocaleString('en-IN')} / person</strong> ·{' '}
+                            Total Staff Salary: <strong>₹{totalStaffSalary.toLocaleString('en-IN')}</strong>
+                          </div>
+                        </div>
+                      );
+                    })()}
+
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
                       <button
                         type="button"
@@ -643,11 +689,11 @@ export function BookingSection() {
                   style={{ opacity: step === 0 ? 0.45 : 1 }}
                 >
                   <ChevronLeft size={16} />
-                  Previous
+                  {language === 'ta' ? 'முந்தையது' : 'Previous'}
                 </button>
                 {step < STEPS.length - 1 && (
                   <button type="button" onClick={nextStep} className="btn-gold btn-sm">
-                    Next Step
+                    {language === 'ta' ? 'அடுத்த படி' : 'Next Step'}
                     <ChevronRight size={16} />
                   </button>
                 )}

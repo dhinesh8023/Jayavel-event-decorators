@@ -5,8 +5,9 @@ import crypto from 'crypto';
 import { initFirebase } from '../config/firebase.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = path.join(__dirname, '..', 'data');
-const STORE_PATH = path.join(DATA_DIR, 'store.json');
+const BUNDLED_STORE_PATH = path.join(__dirname, '..', 'data', 'store.json');
+const DATA_DIR = process.env.VERCEL ? '/tmp' : path.join(__dirname, '..', 'data');
+const STORE_PATH = path.join(DATA_DIR, process.env.VERCEL ? 'jayavel-store.json' : 'store.json');
 
 const { firebaseReady, db } = initFirebase();
 

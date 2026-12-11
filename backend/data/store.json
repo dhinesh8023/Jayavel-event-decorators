@@ -1,5 +1,75 @@
 {
-  "bookings": [],
+  "bookings": [
+    {
+      "id": "JSD-20261209-96D5",
+      "fullName": "Dhinesh",
+      "mobile": "9363930584",
+      "whatsapp": "9363930584",
+      "email": "dhineshjayavel35@gmail.com",
+      "serviceMode": "both",
+      "eventType": "Wedding Stage & Reception",
+      "eventDate": "2027-03-09",
+      "eventMonth": "2027-03",
+      "eventTime": "6.00 Pm",
+      "venueName": "RPRS Mahal",
+      "venueAddress": "",
+      "eventLocation": "Dharmapuri",
+      "guestCount": 1300,
+      "decoration": {
+        "modelId": "jsd-013",
+        "modelNo": "Model No. : 13",
+        "title": "Marigold & Crimson Heritage Stage",
+        "modelPrice": 20000,
+        "themePreference": "Warm Ivory & Champagne Gold",
+        "colorPreference": "Yellow and red ",
+        "notes": "your wish "
+      },
+      "catering": {
+        "dietaryPreference": "Pure Vegetarian",
+        "notes": "",
+        "items": [
+          {
+            "id": "mb-v1",
+            "name": "Ghee Ven Pongal & Arachuvitta Sambar",
+            "category": "Marriage Breakfast — Veg",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v2",
+            "name": "Soft Mallige Idli, Mini Uttapam & Medhu Vadai",
+            "category": "Marriage Breakfast — Veg",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v3",
+            "name": "Poori with Urulaikizhangu Masala",
+            "category": "Marriage Breakfast — Veg",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v4",
+            "name": "Rava Kesari / Pineapple Kesari & 3 Chutneys",
+            "category": "Marriage Breakfast — Veg",
+            "tag": "Veg"
+          },
+          {
+            "id": "mb-v5",
+            "name": "Kumbakonam / Dharmapuri Degree Filter Coffee",
+            "category": "Marriage Breakfast — Veg",
+            "tag": "Veg"
+          }
+        ]
+      },
+      "status": "Enquiry Submitted",
+      "quotationAmount": 20000,
+      "advanceAmount": 0,
+      "amountPaid": 0,
+      "paymentMethod": "Pending",
+      "adminNotes": "",
+      "createdAt": "2026-12-09T05:59:15.234Z",
+      "updatedAt": "2026-12-09T05:59:15.234Z"
+    }
+  ],
   "blockedDates": [],
   "reviews": [
     {
@@ -14,6 +84,33 @@
     }
   ],
   "auditLogs": [
+    {
+      "id": "LOG-5034AB18",
+      "action": "BOOKING_SUBMITTED",
+      "details": {
+        "bookingId": "JSD-20261209-96D5",
+        "customer": "Dhinesh",
+        "eventDate": "2027-03-09",
+        "serviceMode": "both"
+      },
+      "timestamp": "2026-12-09T05:59:15.250Z"
+    },
+    {
+      "id": "LOG-DD7884A4",
+      "action": "ADMIN_LOGIN_SUCCESS",
+      "details": {
+        "username": "M.Jayavel"
+      },
+      "timestamp": "2026-12-08T10:37:05.712Z"
+    },
+    {
+      "id": "LOG-096A4446",
+      "action": "ADMIN_LOGIN_FAILED",
+      "details": {
+        "ip": "::1"
+      },
+      "timestamp": "2026-12-08T10:36:53.534Z"
+    },
     {
       "id": "LOG-36A5A56F",
       "action": "SITE_CONFIG_UPDATED",

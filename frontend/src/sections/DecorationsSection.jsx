@@ -48,8 +48,31 @@ const FEATURED_360_MODELS = [
   JSD_MODELS[29]
 ];
 
+const SERVICE_TA_MAP = {
+  'Wedding Stage Decoration': {
+    title: 'திருமண மேடை அலங்காரம்',
+    description: 'ராயல் ஐவரி துணிகள், செதுக்கப்பட்ட சோபாக்கள், பூ வளையங்கள் மற்றும் தங்க நிற விளக்குகளுடன் பிரம்மாண்ட முகூர்த்த மேடை அமைப்பு.',
+    startingPrice: 'ஆரம்பம் ₹15,000 – ₹35,000 (JSD மாடல்கள்)'
+  },
+  'Reception Decoration': {
+    title: 'வரவேற்பு மேடை அலங்காரம்',
+    description: 'நவீன ஆர்ச்சுகள், ஒளிரும் இதழ் அமைப்புகள், சரவிளக்குகள் மற்றும் கிரிஸ்டல் பூ தூண்களுடன் மாலை வரவேற்பு அலங்காரம்.',
+    startingPrice: 'ஆரம்பம் ₹20,000 – ₹35,000 (JSD மாடல்கள்)'
+  },
+  'Engagement Decoration': {
+    title: 'நிச்சயதார்த்த அலங்காரம்',
+    description: 'அழகிய மோனோகிராம் பின்னணி, இதய பூ பிரேம்கள், மென்மையான துணிகள் மற்றும் ஜோடி இருக்கை அமைப்பு.',
+    startingPrice: 'ஆரம்பம் ₹15,000 – ₹25,000 (JSD மாடல்கள்)'
+  },
+  'Birthday & Baby Shower Decoration': {
+    title: 'பிறந்தநாள் & வளைகாப்பு அலங்காரம்',
+    description: 'வளைகாப்பு (மாடல் 9) மற்றும் வண்ணமயமான பிறந்தநாள் மேடை அலங்காரம் தீம் பொருட்கள் & விளக்குகளுடன்.',
+    startingPrice: 'ஆரம்பம் ₹15,000 (மாடல் 9 & JSD வரிசை)'
+  }
+};
+
 export function DecorationsSection() {
-  const { selectDecorationForEnquiry, siteModels: JSD_MODELS } = usePlatform();
+  const { selectDecorationForEnquiry, siteModels: JSD_MODELS, language = 'en' } = usePlatform();
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [selectedPrice, setSelectedPrice] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
@@ -92,8 +115,12 @@ export function DecorationsSection() {
         <div className="glass-panel" style={{ padding: 'clamp(1.25rem, 4vw, 3rem)' }}>
           <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem', marginBottom: '0.4rem' }}>
             <div>
-              <span className="section-eyebrow">Jayavel Wedding Events · Owner M. Jayavel</span>
-              <h2 className="section-title">Wedding Decorations &amp; All 32 Uploaded JSD Models</h2>
+              <span className="section-eyebrow">
+                {language === 'ta' ? 'ஜெயவேல் திருமண நிகழ்வுகள் · தருமபுரி' : 'Jayavel Wedding Events · Owner M. Jayavel'}
+              </span>
+              <h2 className="section-title">
+                {language === 'ta' ? 'திருமண மேடை அலங்காரங்கள் & 32+ JSD மாடல்கள்' : 'Wedding Decorations & All 32 Uploaded JSD Models'}
+              </h2>
             </div>
             <BrandLogo variant="wedding" size={68} />
           </div>
@@ -211,7 +238,7 @@ export function DecorationsSection() {
             }}
           >
             <h3 className="font-display" style={{ fontSize: '1.45rem' }}>
-              Decoration Services We Provide
+              {language === 'ta' ? 'நாங்கள் வழங்கும் அலங்கார சேவைகள்' : 'Decoration Services We Provide'}
             </h3>
             <button
               type="button"
@@ -219,7 +246,9 @@ export function DecorationsSection() {
               className="btn-outline-gold btn-sm"
             >
               {showAllServices ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
-              {showAllServices ? 'Show Fewer Services' : `View All ${DECORATION_SERVICE_TYPES.length} Services`}
+              {language === 'ta'
+                ? (showAllServices ? 'குறைவான சேவைகள்' : `அனைத்து ${DECORATION_SERVICE_TYPES.length} சேவைகளையும் பார்க்க`)
+                : (showAllServices ? 'Show Fewer Services' : `View All ${DECORATION_SERVICE_TYPES.length} Services`)}
             </button>
           </div>
 
@@ -231,7 +260,9 @@ export function DecorationsSection() {
               marginBottom: '2.75rem'
             }}
           >
-            {visibleServices.map((srv) => (
+            {visibleServices.map((srv) => {
+              const taSrv = language === 'ta' ? SERVICE_TA_MAP[srv.title] : null;
+              return (
               <div
                 key={srv.id}
                 className="ivory-card"
@@ -239,10 +270,10 @@ export function DecorationsSection() {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', marginBottom: '0.35rem' }}>
                   <Sparkles size={16} color="#B08D57" />
-                  <h4 style={{ fontSize: '1.05rem' }}>{srv.title}</h4>
+                  <h4 style={{ fontSize: '1.05rem' }}>{taSrv ? taSrv.title : srv.title}</h4>
                 </div>
                 <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)', flex: 1 }}>
-                  {srv.description}
+                  {taSrv ? taSrv.description : srv.description}
                 </p>
                 <div
                   style={{
@@ -252,7 +283,7 @@ export function DecorationsSection() {
                     color: 'var(--accent-gold-dark)'
                   }}
                 >
-                  {srv.startingPrice}
+                  {taSrv ? taSrv.startingPrice : srv.startingPrice}
                 </div>
                 <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.75rem' }}>
                   {srv.subpagePath ? (
@@ -261,7 +292,7 @@ export function DecorationsSection() {
                       className="btn-outline-gold btn-sm"
                       style={{ flex: 1, fontSize: '0.78rem' }}
                     >
-                      Open Subpage
+                      {language === 'ta' ? 'பக்கம் திறக்க' : 'Open Subpage'}
                     </Link>
                   ) : (
                     <a
@@ -269,7 +300,7 @@ export function DecorationsSection() {
                       className="btn-outline-gold btn-sm"
                       style={{ flex: 1, fontSize: '0.78rem' }}
                     >
-                      View Models
+                      {language === 'ta' ? 'மாடல்கள் பார்க்க' : 'View Models'}
                     </a>
                   )}
                   <button
@@ -278,11 +309,12 @@ export function DecorationsSection() {
                     className="btn-gold btn-sm"
                     style={{ flex: 1, fontSize: '0.78rem' }}
                   >
-                    Enquire
+                    {language === 'ta' ? 'விசாரிக்க' : 'Enquire'}
                   </button>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
 
           {/* Complete 32 Uploaded JSD Model Photos with Exact Prices */}

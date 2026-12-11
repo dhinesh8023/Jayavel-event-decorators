@@ -189,7 +189,7 @@ export async function adminLogin(req, res) {
     coOwner: 'J. Sudha'
   });
 
-  await appendAuditLog('ADMIN_LOGIN_SUCCESS', { username: process.env.ADMIN_USERNAME || 'M.Jayavel' });
+  appendAuditLog('ADMIN_LOGIN_SUCCESS', { username: process.env.ADMIN_USERNAME || 'M.Jayavel' }).catch(() => {});
 
   return res.json({
     token,

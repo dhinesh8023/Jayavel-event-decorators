@@ -1,7 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { X, ChevronLeft, ChevronRight, CheckCircle2, Sparkles, CalendarCheck } from 'lucide-react';
 
 export function LightboxModal({ model, onClose, onPrev, onNext, onEnquire }) {
+  const touchStartX = useRef(null);
   useEffect(() => {
     if (!model) return;
     const handleKey = (e) => {
@@ -35,6 +36,16 @@ export function LightboxModal({ model, onClose, onPrev, onNext, onEnquire }) {
     >
       <div
         onClick={(e) => e.stopPropagation()}
+        onTouchStart={(e) => {
+          touchStartX.current = e.touches[0].clientX;
+        }}
+        onTouchEnd={(e) => {
+          if (touchStartX.current === null) return;
+          const diff = touchStartX.current - e.changedTouches[0].clientX;
+          if (diff > 45 && onNext) onNext();
+          else if (diff < -45 && onPrev) onPrev();
+          touchStartX.current = null;
+        }}
         className="glass-panel-strong"
         style={{
           maxWidth: '1040px',

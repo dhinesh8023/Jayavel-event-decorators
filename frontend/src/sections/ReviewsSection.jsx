@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useState, useEffect } from 'react';
+import { usePlatform } from '../context/PlatformContext';
 import { MessageSquareQuote, Star, PlusCircle, X, Clock, Send, Calendar } from 'lucide-react';
 import { fetchReviews, submitReview } from '../services/api';
 
@@ -30,6 +31,7 @@ function getDaysRemaining(expiresAt) {
 }
 
 export function ReviewsSection() {
+  const { language = 'en' } = usePlatform();
   const [reviews, setReviews] = useState([]);
   const [loading, setLoading] = useState(true);
   const [formOpen, setFormOpen] = useState(false);
@@ -97,8 +99,12 @@ export function ReviewsSection() {
             }}
           >
             <div>
-              <span className="section-eyebrow">Customer Stories · Auto-Managed Retention</span>
-              <h2 className="section-title">Client Reviews &amp; Family Appreciation</h2>
+              <span className="section-eyebrow">
+                {language === 'ta' ? 'வாடிக்கையாளர் கருத்துகள்' : 'Customer Stories · Auto-Managed Retention'}
+              </span>
+              <h2 className="section-title">
+                {language === 'ta' ? 'வாடிக்கையாளர் பாராட்டுகள் & கருத்துகள்' : 'Client Reviews & Family Appreciation'}
+              </h2>
               <p className="section-subtitle">
                 Real client feedback shared by Dharmapuri families. Reviews include their posted
                 date and automatically delete after 30 or 45 days.

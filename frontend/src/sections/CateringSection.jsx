@@ -4,6 +4,85 @@ import { CATERING_SECTIONS, CATERING_SHOWCASE_PHOTOS } from '../data/cateringMen
 import { usePlatform } from '../context/PlatformContext';
 import { BrandLogo } from '../components/BrandLogo';
 
+const DISH_TA_MAP = {
+  'Ghee Ven Pongal & Arachuvitta Sambar': 'நெய் வெண் பொங்கல் & அரைத்துவிட்ட சாம்பார்',
+  'Soft Mallige Idli, Mini Uttapam & Medhu Vadai': 'மல்லிகை இட்லி, மினி ஊத்தப்பம் & மெது வடை',
+  'Poori with Urulaikizhangu Masala': 'பூரி & உருளைக்கிழங்கு மசாலா',
+  'Rava Kesari / Pineapple Kesari & 3 Chutneys': 'ரவா கேசரி / பைனாப்பிள் கேசரி & 3 சட்னிகள்',
+  'Kumbakonam / Dharmapuri Degree Filter Coffee': 'கும்பகோணம் / தருமபுரி டிகிரி பில்டர் காபி',
+  'Soft Idli & Appam with Nattu Kozhi Kulambu': 'இட்லி & ஆப்பம் — நாட்டுக்கோழி குழம்பு',
+  'Idiyappam with Traditional Mutton Paya': 'இடியாப்பம் & பாரம்பரிய மட்டன் பாயா',
+  'Flaky Parotta with Chicken Salna': 'பரோட்டா & சிக்கன் சால்னா',
+  'Pepper Egg Roast / Omelette Station': 'மிளகு முட்டை ரோஸ்ட் / ஆம்லெட்',
+  'Traditional Tamil Nadu Banana Leaf Virundhu': 'பாரம்பரிய தமிழ்நாடு வாழை இலை விருந்து',
+  'Coconut Milk Pulao / Kuska & Veg Kurma': 'தேங்காய்ப்பால் புலாவ் / குஸ்கா & வெஜ் குருமா',
+  'Aviyal, Vazhakkai Poriyal, Kootu & Appalam': 'அவியல், வாழைக்காய் பொரியல், கூட்டு & அப்பளம்',
+  'Arachuvitta Sambar, Milagu Rasam & Curd Rice': 'அரைத்துவிட்ட சாம்பார், மிளகு ரசம் & தயிர் சாதம்',
+  'Elaneer Payasam, Mysore Pak & Ice Cream': 'இளநீர் பாயசம், மைசூர் பாக் & ஐஸ்கிரீம்',
+  'Dharmapuri Seeraga Samba Mutton Biryani': 'தருமபுரி சீரக சம்பா மட்டன் பிரியாணி',
+  'Seeraga Samba Chicken Biryani & Brinjal Gravy': 'சீரக சம்பா சிக்கன் பிரியாணி & கத்திரிக்காய் கிரேவி',
+  'Crispy Chicken 65 & Pepper Chicken Fry': 'கிரிஸ்பி சிக்கன் 65 & மிளகு சிக்கன் வறுவல்',
+  'Mutton Chukka with Parotta & Salna': 'மட்டன் சுக்கா, பரோட்டா & சால்னா',
+  'Grand Banana Leaf Wedding Sadhya / Virundhu': 'பிரம்மாண்ட வாழை இலை திருமண விருந்து',
+  'Ghee Sambar Sadham, Vatha Kuzhambu & Rasam': 'நெய் சாம்பார் சாதம், வத்தக்குழம்பு & ரசம்',
+  'Urulaikizhangu Kara Curry & Beans Usili': 'உருளைக்கிழங்கு காரக் கறி & பீன்ஸ் உசிலி',
+  'Paal Payasam, Jangiri & Hot Gulab Jamun': 'பால் பாயசம், ஜாங்கிரி & சூடான குலாப் ஜாமுன்',
+  'Thayir Pachadi, Pickle & Beeda': 'தயிர் பச்சடி, ஊறுகாய் & பீடா',
+  'Special Mutton Dum Biryani with Onion Raita': 'ஸ்பெஷல் மட்டன் தம் பிரியாணி & வெங்காய ரைத்தா',
+  'Vanjaram / Vavval Tawa Fish Fry': 'வஞ்சிரம் / வாவ்வால் தவா மீன் வறுவல்',
+  'Nattu Kozhi Varuval & Boiled Egg Masala': 'நாட்டுக்கோழி வறுவல் & முட்டை மசாலா',
+  'Mutton Pepper Roast & Chicken Lollipop': 'மட்டன் மிளகு ரோஸ்ட் & சிக்கன் லாலிபாப்',
+  'Live Kal Dosa, Podi Dosa & Idiyappam Counter': 'லைவ் கல் தோசை, பொடி தோசை & இடியாப்பம்',
+  'Parotta & Veg Salna / Chettinad Veg Kurma': 'பரோட்டா & வெஜ் சால்னா / செட்டிநாடு வெஜ் குருமா',
+  'Gobi 65, Veg Manchurian & Mini Vadai': 'கோபி 65, வெஜ் மஞ்சூரியன் & மினி வடை',
+  'Curd Rice with Pomegranate & Carrot Halwa': 'மாதுளை தயிர் சாதம் & கேரட் அல்வா',
+  'Kulfi / Scoop Ice Cream & Rose Milk': 'குல்பி / ஐஸ்கிரீம் & ரோஸ் மில்க்',
+  'Seeraga Samba Chicken & Mutton Biryani': 'சீரக சம்பா சிக்கன் & மட்டன் பிரியாணி',
+  'Kal Dosa / Parotta with Mutton Kari Kuzhambu': 'கல் தோசை / பரோட்டா & மட்டன் கறிக்குழம்பு',
+  'Chicken 65 Bone-in / Boneless & Pepper Fry': 'சிக்கன் 65 & மிளகு வறுவல்',
+  'Egg Kothu Parotta Live Counter': 'முட்டை கொத்து பரோட்டா லைவ் கவுண்டர்',
+  'Tamil Style Veg Pulao & Cauliflower 65': 'தமிழ் ஸ்டைல் வெஜ் புலாவ் & காலிஃபிளவர் 65',
+  'Mini Masala Dosa & Sambar Vadai': 'மினி மசாலா தோசை & சாம்பார் வடை',
+  'Sweet Corn, Veg Cutlet & Tomato Sauce': 'ஸ்வீட் கார்ன், வெஜ் கட்லெட் & சாஸ்',
+  'Hot Gulab Jamun with Vanilla / Butterscotch Ice Cream': 'சூடான குலாப் ஜாமுன் & ஐஸ்கிரீம்',
+  'Chicken Biryani & Boneless Chicken 65': 'சிக்கன் பிரியாணி & போன்லெஸ் சிக்கன் 65',
+  'Madurai Mutton Kola Urundai': 'மதுரை மட்டன் கோலா உருண்டை',
+  'Chicken Fried Rice & Chilli Chicken (Tamil Style)': 'சிக்கன் ஃபிரைட் ரைஸ் & சில்லி சிக்கன்',
+  'Egg Masala & Pepper Chicken Bites': 'முட்டை மசாலா & மிளகு சிக்கன் பைட்ஸ்',
+  'Gobi 65, Mushroom Pepper Fry & Baby Corn Fry': 'கோபி 65, காளான் மிளகு வறுவல் & பேபி கார்ன் ஃபிரை',
+  'Ghee Kuska, Parotta & Chettinad Veg Gravy': 'நெய் குஸ்கா, பரோட்டா & செட்டிநாடு வெஜ் கிரேவி',
+  'Curd Semiya / Bagalabath & Boondi Laddu': 'தயிர் சேமியா / பாகலாபாத் & பூந்தி லட்டு',
+  'Fresh Fruit Custard & Badam Kheer': 'ஃபிரெஷ் ஃப்ரூட் கஸ்டர்ட் & பாதாம் கீர்',
+  'Chettinad Pepper Chicken & Chicken 65': 'செட்டிநாடு மிளகு சிக்கன் & சிக்கன் 65',
+  'Mutton Sukka Varuval & Fish Finger': 'மட்டன் சுக்கா வறுவல் & ஃபிஷ் ஃபிங்கர்',
+  'Seeraga Samba Mutton / Chicken Biryani': 'சீரக சம்பா மட்டன் / சிக்கன் பிரியாணி',
+  'Kothu Parotta with Chicken Salna': 'கொத்து பரோட்டா & சிக்கன் சால்னா',
+  'Hot Medhu Vadai, Onion Bajji & Vazhakkai Bajji': 'சூடான மெது வடை, வெங்காய பஜ்ஜி & வாழைக்காய் பஜ்ஜி',
+  'Kara Pori, Sundal & Murukku Welcome Packs': 'காரப் பொரி, சுண்டல் & முறுக்கு வெல்கம் பேக்',
+  'Crispy Veg Samosa, Veg Puff & Cutlet': 'கிரிஸ்பி வெஜ் சமோசா, வெஜ் பஃப் & கட்லெட்',
+  'Degree Filter Coffee, Masala Chai & Badam Milk': 'டிகிரி பில்டர் காபி, மசாலா டீ & பாதாம் பால்',
+  'Chicken 65 Skewers & Pepper Chicken Pops': 'சிக்கன் 65 ஸ்க்யூவர்ஸ் & மிளகு சிக்கன் பாப்ஸ்',
+  'Madurai Mutton Kola Urundai Bites': 'மதுரை மட்டன் கோலா உருண்டை',
+  'Hot Egg Bonda & Bakery Egg Puff': 'சூடான முட்டை போண்டா & முட்டை பஃப்',
+  'Crispy Fish Fingers & Mint Dip': 'கிரிஸ்பி ஃபிஷ் ஃபிங்கர்ஸ் & புதினா டிப்',
+  'Butter Naan, Garlic Naan & Tandoori Roti': 'பட்டர் நான், கார்லிக் நான் & தந்தூரி ரொட்டி',
+  'Paneer Butter Masala & Kadai Paneer': 'பன்னீர் பட்டர் மசாலா & கடாய் பன்னீர்',
+  'Dal Makhani, Jeera Pulao & Veg Dum Biryani': 'தால் மக்கனி, ஜீரா புலாவ் & வெஜ் தம் பிரியாணி',
+  'Chole Bhature, Gobi Manchurian & Rasmalai': 'சோலே பட்டுரா, கோபி மஞ்சூரியன் & ரசமலாய்',
+  'Classic Butter Chicken & Chicken Tikka Masala': 'கிளாசிக் பட்டர் சிக்கன் & சிக்கன் டிக்கா மசாலா',
+  'Mutton Rogan Josh & Kadai Chicken': 'மட்டன் ரோகன் ஜோஷ் & கடாய் சிக்கன்',
+  'Tandoori Chicken & Chicken Malai Tikka': 'தந்தூரி சிக்கன் & சிக்கன் மலாய் டிக்கா',
+  'Hyderabadi / Mughlai Chicken Dum Biryani': 'ஹைதராபாத் / முகலாய் சிக்கன் தம் பிரியாணி',
+  '5-Variety Traditional Rice (Elumichai, Puli, Thengai, Thayir, Sakkarai Pongal)': '5 வகை பாரம்பரிய சாதம் (எலுமிச்சை, புளி, தேங்காய், தயிர், சர்க்கரை பொங்கல்)',
+  'Crispy Ulundhu Vadai & Masala Vadai': 'உளுந்து வடை & மசாலா வடை',
+  'Aviyal, Potato Fry, Appalam & Mango Pachadi': 'அவியல், உருளைக்கிழங்கு வறுவல், அப்பளம் & மாங்காய் பச்சடி',
+  'Traditional Paal Payasam & Boondi Laddu': 'பால் பாயசம் & பூந்தி லட்டு',
+  'Seeraga Samba Chicken Biryani & Raita': 'சீரக சம்பா சிக்கன் பிரியாணி & ரைத்தா',
+  'Nattu Kozhi Roast & Mutton Kuzhambu with Rice': 'நாட்டுக்கோழி ரோஸ்ட் & மட்டன் குழம்பு சாதம்',
+  'Egg Podimas & Chicken 65': 'முட்டை பொடிமாஸ் & சிக்கன் 65',
+  'Fish Curry & Crispy Fish Fry': 'மீன் குழம்பு & மீன் வறுவல்'
+};
+
 export function CateringSection() {
   const {
     selectedCateringItems,
@@ -12,7 +91,8 @@ export function CateringSection() {
     setBookingServiceMode,
     siteCateringSections: CATERING_SECTIONS,
     siteAdditionalFoodItems = [],
-    cateringStaffSalary: SALARY_PER_PERSON
+    cateringStaffSalary: SALARY_PER_PERSON,
+    language = 'en'
   } = usePlatform();
 
   const [activeSectionId, setActiveSectionId] = useState('All');
@@ -36,13 +116,36 @@ export function CateringSection() {
     if (el) el.scrollIntoView({ behavior: 'smooth' });
   };
 
-  const renderItemButton = (item, sectionTitle, subSectionLabel) => {
+  const getSubMenuItems = (sec, type) => {
+    const list = type === 'Veg' ? sec.vegItems : sec.nonVegItems;
+    return list.map((i) => ({ ...i, category: `${sec.title} — ${type}` }));
+  };
+
+  const isSubMenuSelected = (sec, type) => {
+    const items = getSubMenuItems(sec, type);
+    return items.length > 0 && items.every((it) => selectedCateringItems.some((s) => s.id === it.id));
+  };
+
+  const toggleSubMenu = (sec, type) => {
+    const items = getSubMenuItems(sec, type);
+    const ids = new Set(items.map((i) => i.id));
+    if (isSubMenuSelected(sec, type)) {
+      setSelectedCateringItems((prev) => prev.filter((s) => !ids.has(s.id)));
+    } else {
+      setSelectedCateringItems((prev) => [
+        ...prev.filter((s) => !ids.has(s.id)),
+        ...items
+      ]);
+    }
+  };
+
+  const renderSelectableAdditionalItem = (item, sectionTitle) => {
     const isChecked = selectedCateringItems.some((s) => s.id === item.id);
     return (
       <button
         key={item.id}
         type="button"
-        onClick={() => toggleCateringItem(item, `${sectionTitle} — ${subSectionLabel}`)}
+        onClick={() => toggleCateringItem(item, `${sectionTitle} — Additional`)}
         style={{
           textAlign: 'left',
           padding: '0.58rem 0.72rem',
@@ -58,7 +161,7 @@ export function CateringSection() {
         }}
       >
         <span style={{ fontSize: '0.84rem', fontWeight: 500, color: 'var(--text-espresso)' }}>
-          {item.name}
+          {language === 'ta' && DISH_TA_MAP[item.name] ? DISH_TA_MAP[item.name] : item.name}
         </span>
         <span
           style={{
@@ -80,6 +183,48 @@ export function CateringSection() {
     );
   };
 
+  const renderItemButton = (item) => {
+    const isChecked = selectedCateringItems.some((s) => s.id === item.id);
+    return (
+      <div
+        key={item.id}
+        style={{
+          textAlign: 'left',
+          padding: '0.58rem 0.72rem',
+          borderRadius: '10px',
+          border: isChecked ? '1px solid var(--accent-gold)' : '1px solid var(--border-sand)',
+          background: isChecked ? 'rgba(176,141,87,0.14)' : 'var(--bg-card)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '0.5rem',
+          width: '100%'
+        }}
+      >
+        <span style={{ fontSize: '0.84rem', fontWeight: 500, color: 'var(--text-espresso)' }}>
+          {language === 'ta' && DISH_TA_MAP[item.name] ? DISH_TA_MAP[item.name] : item.name}
+        </span>
+        {isChecked && (
+          <span
+            style={{
+              width: 21,
+              height: 21,
+              borderRadius: '6px',
+              background: 'var(--gradient-gold)',
+              color: '#FFFDF8',
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexShrink: 0
+            }}
+          >
+            <Check size={13} />
+          </span>
+        )}
+      </div>
+    );
+  };
+
   return (
     <section id="catering" className="section-shell">
       <div className="section-container">
@@ -95,17 +240,27 @@ export function CateringSection() {
             }}
           >
             <div>
-              <span className="section-eyebrow">Jayavel Catering Service · Tamil Nadu &amp; North Indian</span>
-              <h2 className="section-title">Authentic Wedding &amp; Event Catering</h2>
+              <span className="section-eyebrow">
+                {language === 'ta' ? 'ஜெயவேல் கேட்டரிங் சேவை · தமிழ்நாடு & வட இந்திய உணவுகள்' : 'Jayavel Catering Service · Tamil Nadu & North Indian'}
+              </span>
+              <h2 className="section-title">
+                {language === 'ta' ? 'தரமான திருமண & விழா சமையல் சேவை' : 'Authentic Wedding & Event Catering'}
+              </h2>
             </div>
             <BrandLogo variant="catering" size={68} />
           </div>
 
           <p className="section-subtitle" style={{ marginBottom: '1.35rem' }}>
-            Dedicated Tamil Nadu event menus (<strong>Marriage Breakfast, Marriage Dinner,
-            Reception Lunch, Reception Dinner, Birthday, Party, Baby Shower, Snacks</strong>) plus a
-            separate <strong>North Indian Food</strong> section. Every section includes both{' '}
-            <strong>Veg (சைவம்)</strong> and <strong>Non-Veg (அசைவம்)</strong> sub-sections.
+            {language === 'ta'
+              ? 'திருமண காலை உணவு, திருமண இரவு விருந்து, வரவேற்பு மதிய/இரவு விருந்து, பிறந்தநாள், பார்ட்டி, வளைகாப்பு, சிற்றுண்டி மற்றும் தனி வட இந்திய உணவுப் பிரிவுகள் — அனைத்தும் சைவம் & அசைவம் வகைகளில்.'
+              : (
+                <>
+                  Dedicated Tamil Nadu event menus (<strong>Marriage Breakfast, Marriage Dinner,
+                  Reception Lunch, Reception Dinner, Birthday, Party, Baby Shower, Snacks</strong>) plus a
+                  separate <strong>North Indian Food</strong> section. Every section includes both{' '}
+                  <strong>Veg (சைவம்)</strong> and <strong>Non-Veg (அசைவம்)</strong> sub-sections.
+                </>
+              )}
           </p>
 
           {/* Compact Visual Showcase Strip */}
@@ -401,9 +556,23 @@ export function CateringSection() {
                         <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#2D6A35', display: 'inline-block' }} />
                         Veg Food (சைவம்)
                       </span>
-                      <span style={{ fontSize: '0.72rem', color: 'var(--text-warm-grey)' }}>
-                        {sec.vegItems.length} items
-                      </span>
+                      <button
+                        type="button"
+                        onClick={() => toggleSubMenu(sec, 'Veg')}
+                        className={isSubMenuSelected(sec, 'Veg') ? 'btn-gold btn-sm' : 'btn-outline-gold btn-sm'}
+                        style={{ padding: '0.25rem 0.65rem', fontSize: '0.74rem' }}
+                      >
+                        {isSubMenuSelected(sec, 'Veg') ? (
+                          <>
+                            <Check size={13} />
+                            {language === 'ta' ? 'சைவம் தேர்ந்தெடுக்கப்பட்டது' : 'Veg Selected'}
+                          </>
+                        ) : (
+                          language === 'ta'
+                            ? `சைவம் தேர்வு (${sec.vegItems.length})`
+                            : `Select Veg (${sec.vegItems.length})`
+                        )}
+                      </button>
                     </div>
                     <div style={{ display: 'grid', gap: '0.45rem' }}>
                       {sec.vegItems.map((item) => renderItemButton(item, sec.title, 'Veg'))}
@@ -433,9 +602,23 @@ export function CateringSection() {
                         <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#9B3834', display: 'inline-block' }} />
                         Non-Veg Food (அசைவம்)
                       </span>
-                      <span style={{ fontSize: '0.72rem', color: 'var(--text-warm-grey)' }}>
-                        {sec.nonVegItems.length} items
-                      </span>
+                      <button
+                        type="button"
+                        onClick={() => toggleSubMenu(sec, 'Non-Veg')}
+                        className={isSubMenuSelected(sec, 'Non-Veg') ? 'btn-gold btn-sm' : 'btn-outline-gold btn-sm'}
+                        style={{ padding: '0.25rem 0.65rem', fontSize: '0.74rem' }}
+                      >
+                        {isSubMenuSelected(sec, 'Non-Veg') ? (
+                          <>
+                            <Check size={13} />
+                            {language === 'ta' ? 'அசைவம் தேர்ந்தெடுக்கப்பட்டது' : 'Non-Veg Selected'}
+                          </>
+                        ) : (
+                          language === 'ta'
+                            ? `அசைவம் தேர்வு (${sec.nonVegItems.length})`
+                            : `Select Non-Veg (${sec.nonVegItems.length})`
+                        )}
+                      </button>
                     </div>
                     <div style={{ display: 'grid', gap: '0.45rem' }}>
                       {sec.nonVegItems.map((item) => renderItemButton(item, sec.title, 'Non-Veg'))}
@@ -482,10 +665,9 @@ export function CateringSection() {
                     }}
                   >
                     {siteAdditionalFoodItems.map((item) =>
-                      renderItemButton(
+                      renderSelectableAdditionalItem(
                         { ...item, id: `${sec.id}-${item.id}` },
-                        sec.title,
-                        'Additional'
+                        sec.title
                       )
                     )}
                   </div>

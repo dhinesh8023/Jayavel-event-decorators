@@ -5,15 +5,17 @@ import { usePlatform } from '../context/PlatformContext';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { DualBrandLogos } from './BrandLogo';
 import { ThemeToggleButton } from './ThemeToggleButton';
+import { LanguageDropdown } from './LanguageDropdown';
+import { UI_TEXT } from '../data/translations';
 
 const NAV_ITEMS = [
-  { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'decorations', label: 'Decorations' },
-  { id: 'catering', label: 'Catering' },
-  { id: 'packages', label: 'Packages' },
-  { id: 'booking', label: 'Booking' },
-  { id: 'contact', label: 'Contact' }
+  { id: 'home', key: 'home' },
+  { id: 'about', key: 'about' },
+  { id: 'decorations', key: 'decorations' },
+  { id: 'catering', key: 'catering' },
+  { id: 'packages', key: 'packages' },
+  { id: 'booking', key: 'booking' },
+  { id: 'contact', key: 'contact' }
 ];
 
 export function Navbar() {
@@ -22,7 +24,9 @@ export function Navbar() {
     activeSection,
     triggerCameraReset,
     immersivePreview,
-    setImmersivePreview
+    setImmersivePreview,
+    language,
+    toggleLanguage
   } = usePlatform();
 
   const scrollTo = (id) => {
@@ -118,13 +122,14 @@ export function Navbar() {
                   cursor: 'pointer'
                 }}
               >
-                {item.label}
+                {UI_TEXT[language]?.nav?.[item.key] || item.key}
               </button>
             );
           })}
         </nav>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+          <LanguageDropdown />
           <ThemeToggleButton />
 
           <button
@@ -214,7 +219,7 @@ export function Navbar() {
                   cursor: 'pointer'
                 }}
               >
-                {item.label}
+                {UI_TEXT[language]?.nav?.[item.key] || item.key}
               </button>
             ))}
           </div>

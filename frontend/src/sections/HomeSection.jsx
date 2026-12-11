@@ -6,7 +6,7 @@ import { usePlatform } from '../context/PlatformContext';
 import { BrandLogo } from '../components/BrandLogo';
 
 export function HomeSection() {
-  const { manualBgIndex, setManualBgIndex, siteBusinessInfo: BUSINESS_INFO } = usePlatform();
+  const { manualBgIndex, setManualBgIndex, siteBusinessInfo: BUSINESS_INFO, language = 'en' } = usePlatform();
 
   const scrollTo = (id) => {
     const el = document.getElementById(id);
@@ -53,7 +53,7 @@ export function HomeSection() {
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.65rem' }}>
               <span className="section-eyebrow" style={{ marginBottom: 0 }}>
                 <Crown size={14} />
-                {BUSINESS_INFO.shortBrand} · Est. in Elegance
+                {language === 'ta' ? `${BUSINESS_INFO.shortBrand} · பாரம்பரியம் & அழகு` : `${BUSINESS_INFO.shortBrand} · Est. in Elegance`}
               </span>
               <span
                 style={{
@@ -98,7 +98,7 @@ export function HomeSection() {
               marginBottom: '0.9rem'
             }}
           >
-            “{BUSINESS_INFO.tagline}”
+            “{language === 'ta' ? 'பாரம்பரியமும் அழகும் நிறைந்த திருமண அலங்காரம் & சமையல்' : BUSINESS_INFO.tagline}”
           </p>
 
           <div
@@ -135,14 +135,15 @@ export function HomeSection() {
                 margin: 0
               }}
             >
-              Curated royal wedding stages, reception arches, bespoke floral artistry, and
-              traditional South &amp; North Indian wedding catering in Dharmapuri. Led by{' '}
+              {language === 'ta'
+                ? 'தருமபுரியில் ராயல் திருமண மேடைகள், வரவேற்பு ஆர்ச்சுகள், பூ அலங்காரம் மற்றும் பாரம்பரிய தென்னிந்திய & வட இந்திய சமையல் சேவை. '
+                : 'Curated royal wedding stages, reception arches, bespoke floral artistry, and traditional South & North Indian wedding catering in Dharmapuri. Led by '}
               <strong style={{ color: 'var(--text-espresso)' }}>
-                Owner {BUSINESS_INFO.leadership.owner}
+                {language === 'ta' ? 'உரிமையாளர்' : 'Owner'} {BUSINESS_INFO.leadership.owner}
               </strong>{' '}
               &amp;{' '}
               <strong style={{ color: 'var(--text-espresso)' }}>
-                Co-Owner {BUSINESS_INFO.leadership.coOwner}
+                {language === 'ta' ? 'இணை உரிமையாளர்' : 'Co-Owner'} {BUSINESS_INFO.leadership.coOwner}
               </strong>
               .
             </p>
@@ -151,7 +152,7 @@ export function HomeSection() {
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.15rem' }}>
             <button type="button" onClick={() => scrollTo('booking')} className="btn-gold">
               <CalendarCheck size={18} />
-              Book Your Event
+              {language === 'ta' ? 'நிகழ்ச்சி முன்பதிவு செய்ய' : 'Book Your Event'}
             </button>
             <button
               type="button"
@@ -159,7 +160,7 @@ export function HomeSection() {
               className="btn-outline-gold"
             >
               <Compass size={18} />
-              Explore Our Services
+              {language === 'ta' ? 'எங்கள் சேவைகளைப் பார்க்க' : 'Explore Our Services'}
             </button>
           </div>
 
@@ -186,7 +187,7 @@ export function HomeSection() {
               }}
             >
               <Layers size={14} color="#B08D57" />
-              3D Backdrop Scene:
+              {language === 'ta' ? '3D பின்னணி காட்சி:' : '3D Backdrop Scene:'}
             </span>
             <button
               type="button"

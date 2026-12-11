@@ -3,6 +3,8 @@ import { Link, useNavigate } from 'react-router-dom';
 import {
   ArrowLeft,
   CalendarCheck,
+  ChevronLeft,
+  ChevronRight,
   Film,
   Image as ImageIcon,
   Maximize2,
@@ -357,6 +359,44 @@ export function EntrancePage() {
             <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginTop: '0.75rem' }}>
               {lightboxPhoto.subtitle}
             </p>
+            {ENTRANCE_PHOTOS.length > 1 && (() => {
+              const currentIdx = ENTRANCE_PHOTOS.findIndex((p) => p.id === lightboxPhoto.id);
+              const prevIdx = (currentIdx - 1 + ENTRANCE_PHOTOS.length) % ENTRANCE_PHOTOS.length;
+              const nextIdx = (currentIdx + 1) % ENTRANCE_PHOTOS.length;
+              return (
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    gap: '0.75rem',
+                    marginTop: '1rem',
+                    paddingTop: '0.85rem',
+                    borderTop: '1px solid var(--border-sand)'
+                  }}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setLightboxPhoto(ENTRANCE_PHOTOS[prevIdx])}
+                    className="btn-outline-gold btn-sm"
+                  >
+                    <ChevronLeft size={16} />
+                    Previous
+                  </button>
+                  <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600 }}>
+                    {currentIdx + 1} / {ENTRANCE_PHOTOS.length}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setLightboxPhoto(ENTRANCE_PHOTOS[nextIdx])}
+                    className="btn-gold btn-sm"
+                  >
+                    Next
+                    <ChevronRight size={16} />
+                  </button>
+                </div>
+              );
+            })()}
           </div>
         </div>
       )}

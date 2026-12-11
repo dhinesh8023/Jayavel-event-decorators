@@ -7,6 +7,7 @@ import {
   STAGE_BACKGROUNDS
 } from './BackgroundPlane';
 import { Particles } from './Particles';
+import { WeddingVenue } from './WeddingVenue';
 import { CameraController } from './CameraController';
 import { useScrollCameraSync } from './ScrollScene';
 import { useReducedMotion } from '../hooks/useReducedMotion';
@@ -130,6 +131,7 @@ export function Scene() {
               isDark={isDark}
             />
           </Suspense>
+          <WeddingVenue isMobile={typeof window !== 'undefined' && window.innerWidth <= 768} />
           <Particles count={95} reducedMotion={reducedMotion} />
           <CameraController
             scrollWaypointRef={scrollWaypointRef}

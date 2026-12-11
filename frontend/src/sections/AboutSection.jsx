@@ -1,40 +1,75 @@
 import { Award, HeartHandshake, Sparkles, Utensils, Users, ShieldCheck } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/businessInfo';
 import { BrandLogo } from '../components/BrandLogo';
+import { usePlatform } from '../context/PlatformContext';
 
-const STRENGTHS = [
+const STRENGTHS_EN = [
   {
     icon: Sparkles,
-    title: 'Tailored Stage Artistry',
-    text: '32 documented JSD stage designs spanning royal ivory florals, backlit petals, golden lattice arches, and traditional Tamil mandapam themes.'
+    title: '32+ Stage Designs',
+    text: 'Royal florals, backlit petals, golden arches & Tamil mandapam themes.'
   },
   {
     icon: Utensils,
-    title: 'Hygienic Authentic Catering',
-    text: 'Both pure vegetarian banana-leaf virundhu and grand non-vegetarian feasts crafted with fresh regional ingredients.'
+    title: 'Hygienic Catering',
+    text: 'Authentic Veg banana-leaf virundhu & grand Non-Veg feasts.'
   },
   {
     icon: HeartHandshake,
-    title: 'Direct Owner Supervision',
-    text: 'Every stage setup and dining service is personally overseen by Owner M. Jayavel and Co-Owner J. Sudha.'
+    title: 'Owner Supervision',
+    text: 'Personally overseen by Owner M. Jayavel & Co-Owner J. Sudha.'
   },
   {
     icon: ShieldCheck,
-    title: 'Transparent Pricing & Planning',
-    text: 'Clear starting stage model prices with customizable add-ons and itemized quotations tailored to your venue and guest count.'
+    title: 'Transparent Pricing',
+    text: 'Clear stage model prices & itemized quotations for your event.'
+  }
+];
+
+const STRENGTHS_TA = [
+  {
+    icon: Sparkles,
+    title: '32+ மேடை அலங்காரங்கள்',
+    text: 'பூ அலங்காரம், கோல்டன் ஆர்ச்சுகள் & பாரம்பரிய தமிழ் மண்டபம்.'
+  },
+  {
+    icon: Utensils,
+    title: 'சுத்தமான சமையல் சேவை',
+    text: 'வாழை இலை சைவ விருந்து & அசைவ விருந்து வகைகள்.'
+  },
+  {
+    icon: HeartHandshake,
+    title: 'நேரடி கண்காணிப்பு',
+    text: 'உரிமையாளர்கள் M. ஜெயவேல் & J. சுதா நேரடி மேற்பார்வை.'
+  },
+  {
+    icon: ShieldCheck,
+    title: 'தெளிவான விலை விபரம்',
+    text: 'மறைமுக கட்டணமின்றி நேரடி மாடல் விலைகள்.'
   }
 ];
 
 export function AboutSection() {
+  const { language } = usePlatform();
+  const isTa = language === 'ta';
+  const STRENGTHS = isTa ? STRENGTHS_TA : STRENGTHS_EN;
+
   return (
     <section id="about" className="section-shell">
       <div className="section-container">
         <div className="glass-panel" style={{ padding: 'clamp(1.75rem, 4vw, 3rem)' }}>
-          <span className="section-eyebrow">About Us · Dharmapuri, Tamil Nadu</span>
-          <h2 className="section-title">Crafting Timeless Celebrations With Warmth &amp; Grace</h2>
+          <span className="section-eyebrow">
+            {isTa ? 'எங்களைப் பற்றி · தருமபுரி, தமிழ்நாடு' : 'About Us · Dharmapuri, Tamil Nadu'}
+          </span>
+          <h2 className="section-title">
+            {isTa
+              ? 'பாரம்பரியமும் அழகும் நிறைந்த திருமண விழாக்கள்'
+              : 'Crafting Timeless Celebrations With Warmth & Grace'}
+          </h2>
           <p className="section-subtitle" style={{ marginBottom: '2rem' }}>
-            {BUSINESS_INFO.name} brings together architectural wedding stage design and memorable
-            hospitality under one trusted family-led banner in Dharmapuri.
+            {isTa
+              ? `${BUSINESS_INFO.name} — தருமபுரியில் நம்பிக்கைக்குரிய திருமண அலங்காரம் மற்றும் கேட்டரிங் சேவை.`
+              : `${BUSINESS_INFO.name} — Trusted wedding stage design & catering in Dharmapuri.`}
           </p>
 
           {/* Leadership & Two Divisions */}
@@ -89,25 +124,33 @@ export function AboutSection() {
             }}
           >
             <div className="ivory-card" style={{ padding: '1.35rem', background: 'var(--bg-ivory)' }}>
-              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.45rem' }}>Our Story</h3>
+              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.45rem' }}>
+                {isTa ? 'எங்கள் கதை' : 'Our Story'}
+              </h3>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                Founded in Dharmapuri by M. Jayavel alongside Co-Owner J. Sudha, JSD grew from a
-                passion for transforming local marriage halls into unforgettable ceremonial spaces
-                paired with authentic celebratory dining.
+                {isTa
+                  ? 'தருமபுரியில் M. ஜெயவேல் மற்றும் இணை உரிமையாளர் J. சுதா ஆகியோரால் தொடங்கப்பட்ட JSD, திருமண மண்டபங்களை அழகிய விழாக்களாக மாற்றுகிறது.'
+                  : 'Founded in Dharmapuri by M. Jayavel alongside Co-Owner J. Sudha, JSD grew from a passion for transforming local marriage halls into unforgettable ceremonial spaces paired with authentic celebratory dining.'}
               </p>
             </div>
             <div className="ivory-card" style={{ padding: '1.35rem', background: 'var(--bg-ivory)' }}>
-              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.45rem' }}>Our Mission</h3>
+              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.45rem' }}>
+                {isTa ? 'எங்கள் நோக்கம்' : 'Our Mission'}
+              </h3>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                To deliver stress-free, punctual, and visually refined stage decorations and
-                wholesome catering tailored to every family’s traditions and budget.
+                {isTa
+                  ? 'ஒவ்வொரு குடும்பத்தின் பாரம்பரியத்திற்கும் பட்ஜெட்டிற்கும் ஏற்ப நேரந்தவறாத மேடை அலங்காரம் மற்றும் தரமான சமையல் சேவை.'
+                  : 'To deliver stress-free, punctual, and visually refined stage decorations and wholesome catering tailored to every family’s traditions and budget.'}
               </p>
             </div>
             <div className="ivory-card" style={{ padding: '1.35rem', background: 'var(--bg-ivory)' }}>
-              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.45rem' }}>Our Vision</h3>
+              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.45rem' }}>
+                {isTa ? 'எங்கள் பார்வை' : 'Our Vision'}
+              </h3>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                To be Dharmapuri’s most trusted full-service wedding events and catering partner—known
-                for craftsmanship, integrity, and lasting family memories.
+                {isTa
+                  ? 'தருமபுரியின் மிகவும் நம்பகமான முழுமையான திருமண அலங்காரம் & சமையல் கூட்டாளராகத் திகழ்வது.'
+                  : 'To be Dharmapuri’s most trusted full-service wedding events and catering partner—known for craftsmanship, integrity, and lasting family memories.'}
               </p>
             </div>
           </div>
@@ -136,34 +179,6 @@ export function AboutSection() {
             })}
           </div>
 
-          {/* Editable Statistics Row */}
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 190px), 1fr))',
-              gap: '0.9rem'
-            }}
-          >
-            {BUSINESS_INFO.statsPlaceholders.map((stat) => (
-              <div
-                key={stat.label}
-                style={{
-                  padding: '1rem 1.15rem',
-                  borderRadius: '14px',
-                  background: 'var(--bg-card)',
-                  border: '1px solid var(--border-gold)'
-                }}
-              >
-                <div className="font-display" style={{ fontSize: '1.45rem', color: 'var(--accent-gold-dark)', fontWeight: 700 }}>
-                  {stat.value}
-                </div>
-                <div style={{ fontWeight: 600, fontSize: '0.9rem', marginTop: '0.15rem' }}>{stat.label}</div>
-                <div style={{ fontSize: '0.76rem', color: 'var(--text-warm-grey)', marginTop: '0.25rem' }}>
-                  {stat.isPlaceholder ? <span className="editable-badge">{stat.note}</span> : stat.note}
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

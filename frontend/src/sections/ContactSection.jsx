@@ -6,7 +6,7 @@ import { usePlatform } from '../context/PlatformContext';
 import { DualBrandLogos } from '../components/BrandLogo';
 
 export function ContactSection() {
-  const { setPortalInfoOpen, siteBusinessInfo: BUSINESS_INFO } = usePlatform();
+  const { setPortalInfoOpen, siteBusinessInfo: BUSINESS_INFO, language = 'en' } = usePlatform();
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [message, setMessage] = useState('');
@@ -25,8 +25,12 @@ export function ContactSection() {
     <section id="contact" className="section-shell" style={{ paddingBottom: '2.5rem' }}>
       <div className="section-container">
         <div className="glass-panel" style={{ padding: 'clamp(1.75rem, 4vw, 3rem)' }}>
-          <span className="section-eyebrow">Contact Jayavel · Dharmapuri</span>
-          <h2 className="section-title">Plan Your Celebration With Us</h2>
+          <span className="section-eyebrow">
+            {language === 'ta' ? 'நேரடி தொடர்பு · தருமபுரி' : 'Contact Jayavel · Dharmapuri'}
+          </span>
+          <h2 className="section-title">
+            {language === 'ta' ? 'நேரில் வர அல்லது வாட்ஸ்அப்பில் தொடர்பு கொள்ள' : 'Plan Your Celebration With Us'}
+          </h2>
           <p className="section-subtitle" style={{ marginBottom: '2rem' }}>
             Reach Owner <strong>{BUSINESS_INFO.leadership.owner}</strong> &amp; Co-Owner{' '}
             <strong>{BUSINESS_INFO.leadership.coOwner}</strong> directly for hall visits, custom stage
@@ -133,7 +137,7 @@ export function ContactSection() {
                   type="text"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="Enter your name"
+                  placeholder={language === 'ta' ? 'உங்கள் பெயரை உள்ளிடவும்' : 'Enter your name'}
                   style={{
                     width: '100%',
                     padding: '0.65rem 0.85rem',
@@ -145,13 +149,13 @@ export function ContactSection() {
               </div>
               <div>
                 <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: 600, marginBottom: '0.25rem' }}>
-                  Phone Number
+                  {language === 'ta' ? 'தொலைபேசி எண்' : 'Phone Number'}
                 </label>
                 <input
                   type="tel"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder="Your contact number"
+                  placeholder={language === 'ta' ? 'உங்கள் தொடர்பு எண்' : 'Your contact number'}
                   style={{
                     width: '100%',
                     padding: '0.65rem 0.85rem',
@@ -163,13 +167,13 @@ export function ContactSection() {
               </div>
               <div>
                 <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: 600, marginBottom: '0.25rem' }}>
-                  Event Details / Question
+                  {language === 'ta' ? 'நிகழ்ச்சி விவரங்கள் / கேள்வி' : 'Event Details / Question'}
                 </label>
                 <textarea
                   rows={3}
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  placeholder="Share your wedding date, preferred JSD model, or catering enquiry..."
+                  placeholder={language === 'ta' ? 'திருமண தேதி, JSD மாடல் அல்லது சமையல் விவரம்...' : 'Share your wedding date, preferred JSD model, or catering enquiry...'}
                   style={{
                     width: '100%',
                     padding: '0.65rem 0.85rem',
@@ -182,7 +186,7 @@ export function ContactSection() {
               </div>
               <button type="submit" className="btn-gold">
                 <MessageCircle size={17} />
-                Book through WhatsApp ({BUSINESS_INFO.contact.primaryPhone})
+                {language === 'ta' ? 'வாட்ஸ்அப் மூலம் முன்பதிவு' : 'Book through WhatsApp'} ({BUSINESS_INFO.contact.primaryPhone})
               </button>
             </form>
           </div>
