@@ -8,7 +8,7 @@ export function CinematicPreloader({ onComplete }) {
 
   useEffect(() => {
     const start = Date.now();
-    const duration = 2000;
+    const duration = 550;
     const timer = setInterval(() => {
       const elapsed = Date.now() - start;
       const pct = Math.min(100, Math.round((elapsed / duration) * 100));
@@ -18,9 +18,9 @@ export function CinematicPreloader({ onComplete }) {
         setTimeout(() => {
           setDismissed(true);
           onComplete?.();
-        }, 250);
+        }, 80);
       }
-    }, 35);
+    }, 25);
     return () => clearInterval(timer);
   }, [onComplete]);
 

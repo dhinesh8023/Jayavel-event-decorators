@@ -1,22 +1,23 @@
 :root {
   /* Primary Palette — Warm Ivory & Champagne Gold (Light Theme) */
-  --bg-ivory: #F5F0E6;
-  --bg-cream: #E8DDC9;
-  --bg-card: #FFFDF8;
+  --bg-ivory: #F5EFE3;
+  --bg-cream: #E8DFD0;
+  --bg-card: #FFFFFF;
   --bg-frame: #EFE7D8;
-  --bg-glass: rgba(255, 253, 248, 0.84);
-  --bg-glass-strong: rgba(255, 253, 248, 0.94);
-  --bg-header: rgba(255, 253, 248, 0.90);
-  --bg-gradient-panel: linear-gradient(135deg, rgba(255, 253, 248, 0.96) 0%, rgba(232, 221, 201, 0.72) 100%);
-  --bg-backdrop-overlay: radial-gradient(circle at 25% 20%, rgba(255, 253, 248, 0.58) 0%, rgba(245, 240, 230, 0.82) 55%, rgba(232, 221, 201, 0.92) 100%);
-  --bg-carousel-stage: radial-gradient(circle at center, rgba(255, 253, 248, 0.92) 0%, rgba(232, 221, 201, 0.55) 100%);
+  --bg-glass: rgba(255, 255, 255, 0.86);
+  --bg-glass-strong: rgba(255, 255, 255, 0.95);
+  --bg-header: rgba(255, 255, 255, 0.92);
+  --bg-gradient-panel: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(245, 239, 227, 0.82) 100%);
+  --bg-backdrop-overlay: radial-gradient(circle at 25% 20%, rgba(255, 255, 255, 0.58) 0%, rgba(245, 239, 227, 0.84) 55%, rgba(232, 223, 208, 0.92) 100%);
+  --bg-carousel-stage: radial-gradient(circle at center, rgba(255, 255, 255, 0.92) 0%, rgba(245, 239, 227, 0.6) 100%);
 
   /* Accents */
-  --accent-gold: #B08D57;
-  --accent-gold-light: #C9A978;
-  --accent-gold-dark: #8C6B3B;
-  --accent-rose: #A77B65;
-  --accent-rose-soft: rgba(167, 123, 101, 0.14);
+  --accent-gold: #C5A46D;
+  --accent-gold-light: #D6BC8E;
+  --accent-gold-dark: #9B7B46;
+  --accent-burgundy: #542C35;
+  --accent-rose: #542C35;
+  --accent-rose-soft: rgba(84, 44, 53, 0.12);
 
   /* Typography Colors */
   --text-espresso: #29231F;

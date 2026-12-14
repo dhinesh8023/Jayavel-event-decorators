@@ -575,7 +575,11 @@ export function CateringSection() {
                       </button>
                     </div>
                     <div style={{ display: 'grid', gap: '0.45rem' }}>
-                      {sec.vegItems.map((item) => renderItemButton(item, sec.title, 'Veg'))}
+                      {sec.vegItems.map((item) =>
+                        sec.isSnacksWithPricing
+                          ? renderSelectableAdditionalItem(item, `${sec.title} — Veg`)
+                          : renderItemButton(item, sec.title, 'Veg')
+                      )}
                     </div>
                   </div>
 
@@ -621,12 +625,17 @@ export function CateringSection() {
                       </button>
                     </div>
                     <div style={{ display: 'grid', gap: '0.45rem' }}>
-                      {sec.nonVegItems.map((item) => renderItemButton(item, sec.title, 'Non-Veg'))}
+                      {sec.nonVegItems.map((item) =>
+                        sec.isSnacksWithPricing
+                          ? renderSelectableAdditionalItem(item, `${sec.title} — Non-Veg`)
+                          : renderItemButton(item, sec.title, 'Non-Veg')
+                      )}
                     </div>
                   </div>
                 </div>
 
-                {/* Additional Food Items (Included Across All Food Menu Sections) */}
+                {/* Additional Food Items (Included Across All Food Menu Sections except Snacks) */}
+                {!sec.isSnacksWithPricing && (
                 <div
                   style={{
                     marginTop: '1rem',
@@ -672,6 +681,7 @@ export function CateringSection() {
                     )}
                   </div>
                 </div>
+                )}
               </article>
             ))}
           </div>

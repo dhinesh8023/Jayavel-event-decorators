@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { X, ChevronLeft, ChevronRight, CheckCircle2, Sparkles, CalendarCheck } from 'lucide-react';
 
 export function LightboxModal({ model, onClose, onPrev, onNext, onEnquire }) {
@@ -16,7 +17,7 @@ export function LightboxModal({ model, onClose, onPrev, onNext, onEnquire }) {
 
   if (!model) return null;
 
-  return (
+  return createPortal(
     <div
       role="dialog"
       aria-modal="true"
@@ -25,7 +26,7 @@ export function LightboxModal({ model, onClose, onPrev, onNext, onEnquire }) {
       style={{
         position: 'fixed',
         inset: 0,
-        zIndex: 60,
+        zIndex: 9999,
         background: 'rgba(41, 35, 31, 0.72)',
         backdropFilter: 'blur(8px)',
         display: 'flex',
@@ -239,6 +240,7 @@ export function LightboxModal({ model, onClose, onPrev, onNext, onEnquire }) {
           </div>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }

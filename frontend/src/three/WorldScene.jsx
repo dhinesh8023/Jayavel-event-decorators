@@ -61,7 +61,7 @@ function ZoneCameraRig({ activeZone, reducedMotion, isMobile }) {
   return null;
 }
 
-export function WorldScene({ activeZone, onSelectZone, language }) {
+export function WorldScene({ activeZone, onSelectZone, language, accentColor = '#C6AE8C', bgColor = '#F7F5F0' }) {
   const reducedMotion = useReducedMotion();
   const isMobile = typeof window !== 'undefined' && window.innerWidth <= 768;
 
@@ -73,8 +73,8 @@ export function WorldScene({ activeZone, onSelectZone, language }) {
           camera={{ fov: isMobile ? 62 : 50, near: 0.1, far: 160, position: [0, 1.4, 14] }}
           gl={{ antialias: true, powerPreference: 'high-performance' }}
         >
-          <color attach="background" args={['#F7F5F0']} />
-          <fog attach="fog" args={['#F7F5F0', 16, 52]} />
+          <color attach="background" args={[bgColor]} />
+          <fog attach="fog" args={[bgColor, 16, 52]} />
           <Suspense fallback={null}>
             <Lighting />
             <ZoneCameraRig
@@ -87,6 +87,7 @@ export function WorldScene({ activeZone, onSelectZone, language }) {
               activeZone={activeZone}
               onSelectZone={onSelectZone}
               language={language}
+              accentColor={accentColor}
             />
             <Particles count={isMobile ? 45 : 95} reducedMotion={reducedMotion} />
           </Suspense>
